@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.8.0 - 2026-12-31
+
+First public release. The disc is the same as 0.1.5, byte for byte; only the version number and the names of the patch files changed.
+
+- Patches are now named `J-SWAT-English-v0.8.0-Track01.xdelta` and `-Track02.xdelta`.
+- Retro Trans can patch the whole disc folder in one step.
+
 ## 0.1.5 - 2026-12-31
 
 One font everywhere. Not released.

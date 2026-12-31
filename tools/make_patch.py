@@ -13,7 +13,7 @@ def sha(p):
     return h.hexdigest()
 def one(i):
     src = Disc().tracks[i][2]; new = R + "/work/output/J-SWAT-EN-v%s/J-SWAT (English v%s) (Track %02d).bin" % (VER, VER, i+1)
-    out = O + "/J-SWAT English v%s (Track %02d).xdelta" % (VER, i+1); chk = R + "/work/build/patched%d.bin" % i
+    out = O + "/J-SWAT-English-v%s-Track%02d.xdelta" % (VER, i+1); chk = R + "/work/build/patched%d.bin" % i
     if sha(src) != KNOWN[i]: raise SystemExit("source track %d is not the known one" % (i+1))
     subprocess.run([X, "-f", "-9", "-S", "djw", "-B", "268435456", "-A", "-e", "-s", src, new, out], check=True)
     subprocess.run([X, "-f", "-d", "-B", "268435456", "-s", src, out, chk], check=True); a, b = sha(new), sha(chk); os.remove(chk)

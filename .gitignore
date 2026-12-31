@@ -20,3 +20,4 @@ work/source/
 work/translation/*/*.json
 !work/translation/*/*.en.json
 __pycache__/
+work/release/

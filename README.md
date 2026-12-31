@@ -15,8 +15,7 @@ real Saturn. The parts that need a player are listed under [Status](#status).
 
 ## Play it
 
-**There is no download yet.** The current version, 0.1.5, is a test build. Until the first release you can [build it](#translate-it) from
-your own disc. It covers:
+**[Download the current release](https://github.com/retro-trans/Tokusou-Kidoutai-J-SWAT/releases/latest)**. Version 0.8.0 covers:
 
 - Briefings, evaluations and advice.
 - 267 pictures with text: menus, equipment, tactics, news tickers and save screens.
@@ -27,28 +26,38 @@ It also fixes a freeze in mission 3 that the Japanese disc has in the emulator t
 
 ### Apply
 
-You need your own disc image, split into one `.bin` per track with a `.cue`. Only tracks 1 and 2 are patched. The patches will come with the
-first release, and `make_patch.py` makes the same files from your own build:
+You need your own disc image, split into one `.bin` per track (12 tracks) with a `.cue`. Only tracks 1 and 2 change.
+
+1. In [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), open **Automatic**, click **Refresh catalog**, then
+   **Browse** to the `.cue` of your original disc. All 12 tracks must be beside it.
+2. Choose **Latest** and a new output folder, then click **Patch**.
+3. Open the `.cue` in the new folder. It holds the complete English disc.
+
+Tracks 3 to 12 and the `.cue` must have the names below, `Tokuso Kidoutai J-SWAT (Japan) (Track 03).bin` and so on. If your `.cue` is
+missing or different, use the one in `J-SWAT-CUE-v0.8.0.zip` from the release.
 
 | Platform | Edition | Required input | Patch |
 | --- | --- | --- | --- |
-| Sega Saturn | Japan (T-20602G V1.003) | Track 1 `.bin`, 743,232 bytes | `J-SWAT English v0.1.5 (Track 01).xdelta` |
-| Sega Saturn | Japan (T-20602G V1.003) | Track 2 `.bin`, 406,987,728 bytes | `J-SWAT English v0.1.5 (Track 02).xdelta` |
+| Sega Saturn | Japan (T-20602G V1.003) | Track 1 `.bin`, 743,232 bytes | `J-SWAT-English-v0.8.0-Track01.xdelta` |
+| Sega Saturn | Japan (T-20602G V1.003) | Track 2 `.bin`, 406,987,728 bytes | `J-SWAT-English-v0.8.0-Track02.xdelta` |
 
-Use Delta Patcher, or xdelta3 on the command line:
+To patch by hand, use Delta Patcher, or xdelta3 in PowerShell with the patches beside your disc files:
 
-    xdelta3 -d -B 268435456 -s "Tokuso Kidoutai J-SWAT (Japan) (Track 01).bin" "J-SWAT English v0.1.5 (Track 01).xdelta" "J-SWAT (English v0.1.5) (Track 01).bin"
-    xdelta3 -d -B 268435456 -s "Tokuso Kidoutai J-SWAT (Japan) (Track 02).bin" "J-SWAT English v0.1.5 (Track 02).xdelta" "J-SWAT (English v0.1.5) (Track 02).bin"
+```powershell
+New-Item -ItemType Directory English
+xdelta3 -d -s "Tokuso Kidoutai J-SWAT (Japan) (Track 01).bin" J-SWAT-English-v0.8.0-Track01.xdelta "English\Tokuso Kidoutai J-SWAT (Japan) (Track 01).bin"
+xdelta3 -d -s "Tokuso Kidoutai J-SWAT (Japan) (Track 02).bin" J-SWAT-English-v0.8.0-Track02.xdelta "English\Tokuso Kidoutai J-SWAT (Japan) (Track 02).bin"
+```
 
-| | SHA-1 before | SHA-1 after 0.1.5 |
+Then copy the `.cue` and tracks 3 to 12 into the `English` folder.
+
+| | SHA-1 before | SHA-1 after 0.8.0 |
 | --- | --- | --- |
 | Track 1 | `894e75217efee64184af6a027699640867839e88` | `b39b7ede67a380888ad045652fe860de88554de9` |
 | Track 2 | `418302cb2f0fa9681487b2481a87e3e533e1be2c` | `0ae2d0b248465b264fcbc8b746e4d5aa934e1b0f` |
 
-Then change the names of tracks 1 and 2 in a copy of your `.cue` to the new files, and keep tracks 3 to 12 as they are.
-
 **Start the patched game from a cold boot.** Emulator save states from the Japanese disc keep the old program in memory. Saves made with the
-Japanese version have not been tested.
+Japanese version have not been tested, so back up your console memory first.
 
 ## Check the translation
 
@@ -77,7 +86,7 @@ python tools/credits.py                          # make the English staff roll m
 python tools/title.py                            # make the English title logo
 #   ... edit work/translation/en/*.en.json ...
 python tools/text.py flags                       # lines that are too long or too fast
-python tools/build.py                            # build work/output/J-SWAT-EN-v0.1.5
+python tools/build.py                            # build work/output/J-SWAT-EN-v0.8.0
 python tools/verify.py                           # compare the built disc with the original and the plan
 python tools/make_patch.py                       # make and test the patches (needs xdelta3)
 ```
@@ -147,8 +156,8 @@ The font is [Fusion Pixel Font](https://github.com/TakWolf/fusion-pixel-font) by
 | Playtesting | by script, in the Ymir emulator only |
 
 **Played in English:** a script played all three missions to their end, with both endings of mission 3, on versions 0.1.2 to 0.1.4. It used
-cheats for energy, ammunition and weaker enemies. 0.1.5 changes only fonts and pictures; its text screens were compared with a font simulator,
-but the missions were not played again.
+cheats for energy, ammunition and weaker enemies. 0.1.5 changed only fonts and pictures. Its text screens were compared with a font simulator,
+but the missions were not played again. 0.8.0 is the same disc as 0.1.5, byte for byte.
 
 **Not played yet:** side rooms the script had no reason to enter, a mission cleared without cheats or by arresting everybody, and anything on
 a real Saturn.

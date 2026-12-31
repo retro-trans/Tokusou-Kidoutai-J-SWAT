@@ -1,4 +1,6 @@
-# Playtest coverage: 0.1.5
+# Playtest coverage: 0.8.0
+
+0.8.0 is the same disc as 0.1.5, byte for byte, so everything said about 0.1.5 below holds for it.
 
 Tested in a headless Ymir build with the sound off. **Not tested on a real Saturn.** On 2026-12-31 a script played all three missions to their real end, with the energy and ammunition topped up and enemies made weak: missions 1 and 2 on 0.1.2, mission 3 on 0.1.3 and 0.1.4 with both endings. One mission was lost on purpose without cheats. The full report and its screenshots are kept with the working files, not in the repository.
 
