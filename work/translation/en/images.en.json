@@ -1,0 +1,747 @@
+{
+"DATA_rlz/00_DATA.1ST": {
+"41": "How do you want to equip?",
+"42": "Choose where to equip it.",
+"43": "Press START to finish.",
+"44": "Deploy with this equipment?",
+"45": "Choose a setup method.",
+"46": "Auto-equipping...",
+"47": "Choose a squad to set up.",
+"48": "Choose where to post them.",
+"49": "You're over the weight limit.",
+"50": "Set the sniping time.",
+"51": "Deploy with this plan?",
+"32": "Auto Equip",
+"33": "Auto Equip",
+"34": "Manual Equip",
+"35": "Manual Equip",
+"52": "Plenty",
+"53": "Aim Well",
+"54": "Too Low",
+"55": "Enough",
+"36": "EQUIP SLOT",
+"37": "S Bullet",
+"38": "M Bullet",
+"39": "Rifle",
+"40": "Shell",
+"60": "Slot is empty",
+"76": "EQUIPPED",
+"77": "SERVICING"
+},
+"BRIF_rlz/00_BRIF.1ST": {
+"39": "How do you want to equip?",
+"40": "How do you want to set up?",
+"41": "Press START to finish.",
+"42": "Deploy with this equipment?",
+"43": "Choose a setup method.",
+"44": "Setting up...",
+"45": "Choose a squad to set up.",
+"46": "Choose where to post them.",
+"47": "FORWARD has no orders yet.",
+"48": "Set the sniping time.",
+"49": "Deploy with this plan?",
+"54": "Auto",
+"55": "Auto",
+"56": "Manual",
+"57": "Manual"
+},
+"OPTION.2ND": {},
+"weapons": [
+"Nautilus",
+"Gargoyle",
+"Archelon",
+"Burst Siz",
+"Beagle",
+"Power Gallock",
+"Mad Eagle",
+"Seven Getter",
+"Magna Shot",
+"Red Eye",
+"Needle Nose",
+"Riot",
+"Tomahawk",
+"Big Revolver",
+"Gun Pointer",
+"Garden Snipe"
+],
+"mode": {
+"BRIF0": "TACTICS",
+"BRIF58": "SITUATION",
+"DATA0": "EQUIPMENT",
+"DATA1": "SELECT GEAR",
+"HYOUKA": "EVALUATION"
+},
+"panel": {
+"p0a": "Body Wt.",
+"p0b": "Max Load",
+"p0c": "Gear Wt.",
+"p0d": "Ammo",
+"p1a": "Length",
+"p1b": "Caliber",
+"p1c": "Weight",
+"p1d": "Rounds",
+"p1e": "Power",
+"p1f": "Rate"
+},
+"squads": "SQUADS",
+"roof": "ROOF",
+"setup": "SETUP",
+"unused": "NOT IN USE",
+"movies": [
+"Lawless Zone",
+"Move Out",
+"Gun Society",
+"Infiltration",
+"Challenge",
+"Decision",
+"Break-In",
+"Takedown",
+"Ambition's End",
+"Ambition Falls",
+"Epilogue"
+],
+"keys": [
+"Weapon",
+"Panel",
+"Target",
+"Arrest",
+"Reload",
+"Fire"
+],
+"LAST.3RD": {
+"next": "Next Mission",
+"retry": "Retry",
+"save": "Save your data?",
+"savenew": "Save the new data?"
+},
+"fiction": [
+"This is a work of fiction.",
+"It has no connection to any real",
+"people, organizations or events."
+],
+"opening": [
+[
+16,
+"Japan, an economic superpower."
+],
+[
+56,
+"In exchange for its enormous economic might,"
+],
+[
+78,
+"it came to bear enormous problems."
+],
+[
+100,
+"Crime rings squirming in the shadow of prosperity."
+],
+[
+121,
+"Worsening public order."
+],
+[
+141,
+"An unprecedented wave of brutal crimes"
+],
+[
+161,
+"using heavy firearms. And a police force"
+],
+[
+179,
+"no longer able to cope with them..."
+],
+[
+264,
+"So the Metropolitan Police secretly formed"
+],
+[
+287,
+"a special unit. Part of neither the police"
+],
+[
+311,
+"nor the Self-Defense Forces, it exists only to"
+],
+[
+333,
+"take total control. Its actions are kept top secret,"
+],
+[
+357,
+"and its very existence is never revealed."
+],
+[
+478,
+"The name of that unit is... J-SWAT."
+]
+],
+"weapon_info": [
+[
+[
+1,
+2
+],
+"Powerful, but heavy and hard to handle."
+],
+[
+[
+3,
+5
+],
+"A small body with plenty of rounds. Easy to handle for a revolver."
+],
+[
+[
+6,
+7
+],
+"Its small body puts no strain on the wearer."
+],
+[
+[
+8,
+11
+],
+"The add-on parts make it feel overweight, but its power is superb."
+],
+[
+[
+12,
+15
+],
+"An early Kawakami Heavy Industries handgun. Weak and short on rounds, but light and easy to handle."
+],
+[
+[
+16,
+18
+],
+"J-SWAT's standard-issue handgun. An excellent, well-balanced gun."
+],
+[
+[
+19,
+22
+],
+"Built for power alone, it is heavy and hard to handle. Using it well takes real skill."
+],
+[
+[
+23,
+27
+],
+"New ammunition gives this handgun-sized weapon more rounds than a machine gun. Its power is not that high, though."
+],
+[
+[
+28,
+32
+],
+"A Type 2 with extra equipment to withstand J-SWAT operations. A makeshift job, but its ammo capacity is attractive."
+],
+[
+[
+33,
+35
+],
+"J-SWAT standard issue. Holds few rounds, but is light and easy to handle."
+],
+[
+[
+36,
+40
+],
+"Known for its huge silencer, but big and hard to handle. It holds an average number of rounds. How you use it is everything."
+],
+[
+[
+41,
+44
+],
+"Its big, heavy body is hard to handle, but the firepower more than makes up for it."
+],
+[
+[
+45,
+47
+],
+"It holds more rounds than the Riot, but is that much heavier."
+],
+[
+[
+48,
+50
+],
+"A nonstandard gun, deployed for its overwhelming firepower."
+],
+[
+[
+51,
+55
+],
+"Developed purely for sniping. Its accuracy and power are superb, but it is awkward for an assault team to use."
+],
+[
+[
+56,
+59
+],
+"Developed for mid-range support. Easy to handle for a sniper rifle, but tricky to time."
+],
+[
+[
+60,
+61
+],
+"Ammunition is counted in sets."
+]
+],
+"news1": [
+[
+0,
+"In the gang war that broke out late last night, the suspects who had barricaded themselves with hostages have surrendered."
+],
+[
+1280,
+"The case was quickly resolved, but there are rumors that the police used a specially trained unit."
+],
+[
+2560,
+"The guns the suspects used were not made by any known manufacturer, nor were they converted guns."
+],
+[
+3840,
+"This points to a large-scale gun manufacturing or smuggling ring."
+],
+[
+4864,
+"The suspects' statements revealed that handguns are becoming widely available on the black market at bargain prices."
+],
+[
+5888,
+"Police are taking this seriously and plan to begin an investigation with a special task force."
+]
+],
+"news2": [
+[
+0,
+"A report from the investigation division."
+],
+[
+384,
+"You took control of the deal and seized the Originals. Both were a success."
+],
+[
+1104,
+"There was one suspicious thing, though."
+],
+[
+1584,
+"The helmets the suspects wore closely resembled J-SWAT's own."
+],
+[
+2352,
+"We asked Kawakami Heavy Industries, and they told us that the helmets share the same concept as the Armored Soldier Project."
+],
+[
+3696,
+"Naturally, that brings Havan, who drew up that project, into the investigation."
+],
+[
+4680,
+"The authorities suspect Havan of making the Original."
+],
+[
+5460,
+"Of course, Havan has no factory that makes the Original."
+],
+[
+6220,
+"So how is Handgunner's circulating it inside Japan? The investigation will now focus on that one question."
+]
+],
+"save1": {
+"clear": [
+[
+18,
+14,
+306,
+147
+],
+[
+10,
+160,
+318,
+196
+]
+],
+"text": [
+[
+24,
+18,
+300,
+17,
+14,
+"l",
+[
+"The Saturn's backup RAM is not ready",
+"yet. (It has not been initialized.)",
+"",
+"On the Save Data Manager screen,",
+"erase all records. (Initialize it.)"
+]
+],
+[
+14,
+164,
+316,
+16,
+12,
+"l",
+[
+"Hold the L or R button and press reset to open",
+"the Saturn's Save Data Manager."
+]
+]
+]
+},
+"save2": {
+"clear": [
+[
+0,
+0,
+320,
+64
+],
+[
+23,
+67,
+289,
+104
+],
+[
+0,
+108,
+320,
+224
+]
+],
+"text": [
+[
+8,
+12,
+316,
+16,
+12,
+"l",
+[
+"There is no free space for a new record. If you start",
+"the game now, you can't save a new record unless",
+"you delete an old one."
+]
+],
+[
+23,
+68,
+289,
+17,
+12,
+"c",
+[
+"Saving a new record requires",
+"5 free blocks."
+]
+],
+[
+8,
+114,
+316,
+16,
+12,
+"l",
+[
+"On the Saturn's Save Data Manager screen,",
+"delete another game's records or copy them to",
+"cartridge RAM, then restart the game."
+]
+],
+[
+8,
+172,
+316,
+16,
+12,
+"l",
+[
+"Hold the L or R button and press reset to open",
+"the Saturn's Save Data Manager."
+]
+]
+]
+},
+"save3": {
+"clear": [
+[
+0,
+0,
+320,
+145
+]
+],
+"buttons": [
+[
+31,
+151,
+118,
+168,
+"Yes"
+],
+[
+199,
+151,
+286,
+168,
+"No"
+]
+],
+"text": [
+[
+0,
+24,
+320,
+22,
+16,
+"c",
+[
+"If you start the game now,",
+"you will not be able to save."
+]
+],
+[
+0,
+114,
+320,
+20,
+16,
+"c",
+[
+"Start the game?"
+]
+]
+]
+},
+"save4": {
+"clear": [
+[
+25,
+24,
+288,
+59
+],
+[
+0,
+64,
+320,
+224
+]
+],
+"text": [
+[
+25,
+25,
+288,
+17,
+12,
+"c",
+[
+"Saving this game's records requires",
+"5 free blocks."
+]
+],
+[
+12,
+88,
+316,
+16,
+12,
+"l",
+[
+"On the Saturn's Save Data Manager screen,",
+"delete another game's records or copy them to",
+"cartridge RAM, then restart the game."
+]
+],
+[
+12,
+148,
+316,
+16,
+12,
+"l",
+[
+"Hold the L or R button and press reset to open",
+"the Saturn's Save Data Manager."
+]
+]
+]
+},
+"save5": {
+"clear": [
+[
+0,
+0,
+320,
+66
+],
+[
+24,
+70,
+288,
+106
+],
+[
+0,
+112,
+320,
+224
+]
+],
+"text": [
+[
+12,
+22,
+316,
+16,
+12,
+"l",
+[
+"The record could not be saved correctly.",
+"Please try again."
+]
+],
+[
+24,
+71,
+288,
+17,
+12,
+"c",
+[
+"Saving this game's records requires",
+"5 free blocks."
+]
+],
+[
+12,
+120,
+316,
+16,
+12,
+"l",
+[
+"On the Saturn's Save Data Manager screen,",
+"delete another game's records or copy them to",
+"cartridge RAM, then restart the game."
+]
+],
+[
+12,
+180,
+316,
+16,
+12,
+"l",
+[
+"Hold the L or R button and press reset to open",
+"the Saturn's Save Data Manager."
+]
+]
+]
+},
+"save6": {
+"clear": [
+[
+0,
+0,
+320,
+100
+]
+],
+"buttons": [
+[
+52,
+108,
+272,
+125,
+"Internal Backup RAM"
+],
+[
+52,
+162,
+272,
+179,
+"Cartridge RAM"
+]
+],
+"text": [
+[
+44,
+28,
+316,
+22,
+16,
+"l",
+[
+"Choose the backup RAM to use."
+]
+]
+]
+},
+"save7": {
+"clear": [
+[
+18,
+14,
+306,
+148
+],
+[
+10,
+155,
+320,
+196
+]
+],
+"text": [
+[
+24,
+20,
+304,
+20,
+14,
+"l",
+[
+"You can't start the game",
+"with this record.",
+"",
+"Delete the game record (JSWAT___001)",
+"and restart the game."
+]
+],
+[
+20,
+160,
+320,
+16,
+12,
+"l",
+[
+"Hold the L or R button and press reset to open",
+"the Saturn's Save Data Manager."
+]
+]
+]
+}
+}

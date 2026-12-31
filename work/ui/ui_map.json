@@ -1,0 +1,450 @@
+{
+ "briefing": {
+  "elements": [
+   {
+    "id": "mode_title",
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 34,
+    "source": "BRIF.RLZ/BRIF.1ST"
+   },
+   {
+    "id": "floor_number",
+    "x": 275,
+    "y": 11,
+    "w": 28,
+    "h": 20,
+    "source": "1.BIN"
+   },
+   {
+    "id": "floor_plan",
+    "x": 16,
+    "y": 43,
+    "w": 288,
+    "h": 116,
+    "source": "JSWAT01-03 maps"
+   },
+   {
+    "id": "briefing_text",
+    "x": 16,
+    "y": 172,
+    "w": 272,
+    "h": 40,
+    "source": "B1-3xIVENT.TBL, font talk"
+   },
+   {
+    "id": "next_page_arrow",
+    "x": 297,
+    "y": 202,
+    "w": 14,
+    "h": 13,
+    "source": "1.BIN"
+   }
+  ]
+ },
+ "equipment": {
+  "elements": [
+   {
+    "id": "mode_title",
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 34,
+    "source": "BRIF.RLZ/BRIF.1ST"
+   },
+   {
+    "id": "gear_slots",
+    "x": 2,
+    "y": 42,
+    "w": 62,
+    "h": 96,
+    "source": "DATA.RLZ/DATA.1ST"
+   },
+   {
+    "id": "body_status",
+    "x": 194,
+    "y": 96,
+    "w": 120,
+    "h": 68,
+    "source": "DATA.RLZ/DATA.1ST"
+   },
+   {
+    "id": "weapons_window",
+    "x": 206,
+    "y": 36,
+    "w": 102,
+    "h": 54,
+    "source": "DATA.RLZ/DATA.1ST"
+   },
+   {
+    "id": "choice_yes",
+    "x": 40,
+    "y": 176,
+    "w": 104,
+    "h": 16,
+    "source": "DATA.RLZ/DATA.1ST"
+   },
+   {
+    "id": "choice_no",
+    "x": 176,
+    "y": 176,
+    "w": 104,
+    "h": 16,
+    "source": "DATA.RLZ/DATA.1ST"
+   },
+   {
+    "id": "message_strip",
+    "x": 28,
+    "y": 194,
+    "w": 264,
+    "h": 16,
+    "source": "DATA.RLZ/SCROLL.DAT"
+   }
+  ]
+ },
+ "tactics": {
+  "elements": [
+   {
+    "id": "mode_title",
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 34,
+    "source": "BRIF.RLZ/BRIF.1ST"
+   },
+   {
+    "id": "choice_auto",
+    "x": 40,
+    "y": 176,
+    "w": 104,
+    "h": 16,
+    "source": "DATA.RLZ/DATA.1ST"
+   },
+   {
+    "id": "choice_manual",
+    "x": 176,
+    "y": 176,
+    "w": 104,
+    "h": 16,
+    "source": "DATA.RLZ/DATA.1ST"
+   },
+   {
+    "id": "message_strip",
+    "x": 28,
+    "y": 194,
+    "w": 264,
+    "h": 16,
+    "source": "DATA.RLZ/SCROLL.DAT"
+   }
+  ]
+ },
+ "mission_hud": {
+  "elements": [
+   {
+    "id": "weapon_plate",
+    "x": 56,
+    "y": 5,
+    "w": 206,
+    "h": 34,
+    "source": "GAME.RLZ/PANEL10.2D"
+   },
+   {
+    "id": "rounds_left",
+    "x": 262,
+    "y": 6,
+    "w": 54,
+    "h": 38,
+    "source": "GAME.RLZ/PANEL10.2D"
+   },
+   {
+    "id": "heading",
+    "x": 228,
+    "y": 52,
+    "w": 62,
+    "h": 16,
+    "source": "GAME.RLZ/PANEL10.2D"
+   },
+   {
+    "id": "sight_ammo",
+    "x": 192,
+    "y": 75,
+    "w": 36,
+    "h": 58,
+    "source": "GAME.RLZ/PANEL10.2D"
+   },
+   {
+    "id": "bpm",
+    "x": 2,
+    "y": 115,
+    "w": 50,
+    "h": 60,
+    "source": "GAME.RLZ/PANEL10.2D"
+   },
+   {
+    "id": "timer",
+    "x": 250,
+    "y": 110,
+    "w": 68,
+    "h": 68,
+    "source": "GAME.RLZ/PANEL10.2D"
+   },
+   {
+    "id": "elapsed_time",
+    "x": 238,
+    "y": 185,
+    "w": 72,
+    "h": 30,
+    "source": "GAME.RLZ/PANEL10.2D"
+   },
+   {
+    "id": "radio_subtitle",
+    "x": 80,
+    "y": 196,
+    "w": 156,
+    "h": 24,
+    "source": "2.BIN extension, font sub"
+   }
+  ]
+ },
+ "evaluation": {
+  "elements": [
+   {
+    "id": "mode_title",
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 34,
+    "source": "LAST.RLZ/HYOUKA.DG2"
+   },
+   {
+    "id": "picture",
+    "x": 31,
+    "y": 32,
+    "w": 256,
+    "h": 128,
+    "source": "H_BAD / H_NOR / H_OK.DG2"
+   },
+   {
+    "id": "verdict_and_advice",
+    "x": 16,
+    "y": 172,
+    "w": 272,
+    "h": 40,
+    "source": "voice.json (IROIRO), LASTTBL.RLZ, font talk"
+   }
+  ]
+ },
+ "rank_menu": {
+  "elements": [
+   {
+    "id": "next_mission",
+    "x": 40,
+    "y": 168,
+    "w": 104,
+    "h": 16,
+    "source": "LAST.3RD"
+   },
+   {
+    "id": "retry",
+    "x": 160,
+    "y": 168,
+    "w": 104,
+    "h": 16,
+    "source": "LAST.3RD"
+   },
+   {
+    "id": "save",
+    "x": 40,
+    "y": 192,
+    "w": 104,
+    "h": 16,
+    "source": "LAST.3RD"
+   },
+   {
+    "id": "load",
+    "x": 160,
+    "y": 192,
+    "w": 104,
+    "h": 16,
+    "source": "LAST.3RD"
+   }
+  ]
+ },
+ "save": {
+  "elements": [
+   {
+    "id": "old_data",
+    "x": 16,
+    "y": 8,
+    "w": 104,
+    "h": 22,
+    "source": "RANK.RLZ"
+   },
+   {
+    "id": "new_data",
+    "x": 16,
+    "y": 88,
+    "w": 104,
+    "h": 22,
+    "source": "RANK.RLZ"
+   },
+   {
+    "id": "question",
+    "x": 90,
+    "y": 168,
+    "w": 120,
+    "h": 18,
+    "source": "SAVE01-07.DG2"
+   },
+   {
+    "id": "yes",
+    "x": 40,
+    "y": 192,
+    "w": 104,
+    "h": 16,
+    "source": "SAVE01-07.DG2"
+   },
+   {
+    "id": "no",
+    "x": 160,
+    "y": 192,
+    "w": 104,
+    "h": 16,
+    "source": "SAVE01-07.DG2"
+   }
+  ]
+ },
+ "color_control": {
+  "elements": [
+   {
+    "id": "color_balance_panel",
+    "x": 0,
+    "y": 0,
+    "w": 150,
+    "h": 108,
+    "source": "OPTION.2ND"
+   }
+  ]
+ },
+ "movie_subtitle": {
+  "elements": [
+   {
+    "id": "picture",
+    "x": 0,
+    "y": 26,
+    "w": 320,
+    "h": 172,
+    "source": "FILM/*.CPK"
+   },
+   {
+    "id": "subtitle",
+    "x": 8,
+    "y": 199,
+    "w": 304,
+    "h": 24,
+    "source": "movies.json, font sub"
+   }
+  ]
+ },
+ "title_menu": {
+  "elements": [
+   {
+    "id": "title_logo",
+    "x": 24,
+    "y": 40,
+    "w": 276,
+    "h": 82,
+    "source": "JSTITLE.CPK, OPEN.RLZ/OPEN.BG picture 3"
+   },
+   {
+    "id": "menu",
+    "x": 104,
+    "y": 124,
+    "w": 112,
+    "h": 72,
+    "source": "OPEN.RLZ/OPEN.BG"
+   }
+  ]
+ },
+ "movie_player": {
+  "elements": [
+   {
+    "id": "movie_title",
+    "x": 13,
+    "y": 122,
+    "w": 118,
+    "h": 46,
+    "source": "OPTION.2ND 73-83, OPTION.1ST 3"
+   },
+   {
+    "id": "play",
+    "x": 187,
+    "y": 90,
+    "w": 106,
+    "h": 28,
+    "source": "OPTION.2ND 99-100"
+   },
+   {
+    "id": "selector_plate",
+    "x": 184,
+    "y": 178,
+    "w": 130,
+    "h": 38,
+    "source": "OPTION.2ND"
+   }
+  ]
+ },
+ "weapon_sheet": {
+  "elements": [
+   {
+    "id": "mode_title",
+    "x": 0,
+    "y": 0,
+    "w": 134,
+    "h": 34,
+    "source": "DATA.RLZ/DATA.1ST 1"
+   },
+   {
+    "id": "weapon_name",
+    "x": 197,
+    "y": 24,
+    "w": 110,
+    "h": 16,
+    "source": "DATA.1ST 12-27"
+   },
+   {
+    "id": "ammo_overlay",
+    "x": 211,
+    "y": 67,
+    "w": 104,
+    "h": 28,
+    "source": "DATA.1ST 78"
+   },
+   {
+    "id": "data_labels",
+    "x": 211,
+    "y": 98,
+    "w": 52,
+    "h": 62,
+    "source": "DATA.1ST 1"
+   },
+   {
+    "id": "ammo_box",
+    "x": 112,
+    "y": 118,
+    "w": 94,
+    "h": 42,
+    "source": "DATA.1ST 37-40"
+   },
+   {
+    "id": "ticker",
+    "x": 14,
+    "y": 172,
+    "w": 292,
+    "h": 40,
+    "source": "DATA.RLZ/SCROLL.DAT"
+   }
+  ]
+ }
+}

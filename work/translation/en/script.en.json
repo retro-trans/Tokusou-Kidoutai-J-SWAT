@@ -1,0 +1,235 @@
+[
+{
+"id": "B11",
+"file": "B11IVENT.TBL",
+"sha": "976cda5551cb",
+"speaker": "Commander",
+"en": [
+"The building is still full of cargo and scrap left behind when it was abandoned. The suspects are using it for barricades, so expect the interior to be more complex than the floor plan shows.",
+"Their leader is most likely on the top floor.",
+"There turned out to be a few more suspects than first reported. Take extra ammunition.",
+"There are hostages on every floor. Be very careful not to mistake them for suspects.",
+"The time limit is 15 minutes! Ideally, finish within 8. That is the situation."
+]
+},
+{
+"id": "B12",
+"file": "B12IVENT.TBL",
+"sha": "3ce75c93a9b9",
+"speaker": "Commander",
+"en": [
+"The building is still full of cargo and scrap left behind when it was abandoned. The suspects are using it for barricades, so expect the interior to be more complex than the floor plan shows.",
+"Their leader is most likely on the top floor.",
+"There turned out to be a few more suspects than first reported. Take extra ammunition.",
+"There are hostages on every floor. Be very careful not to mistake them for suspects.",
+"The time limit is 15 minutes! Ideally, finish within 6. That is the situation."
+]
+},
+{
+"id": "B13",
+"file": "B13IVENT.TBL",
+"sha": "425ef6e7d3cb",
+"speaker": "Commander",
+"en": [
+"The building is still full of cargo and scrap left behind when it was abandoned. The suspects are using it for barricades, so expect the interior to be more complex than the floor plan shows.",
+"Their leader is most likely on the top floor.",
+"There turned out to be a few more suspects than first reported. Take extra ammunition.",
+"There are hostages on every floor. Be very careful not to mistake them for suspects.",
+"The time limit is 15 minutes! Ideally, finish within 4. That is the situation."
+]
+},
+{
+"id": "B21",
+"file": "B21IVENT.TBL",
+"sha": "cbcd9231bc8a",
+"speaker": "Commander",
+"en": [
+"The warehouse is packed with shipping containers that turn the interior into a maze.",
+"Visibility is poor, too! Think ahead and watch every move you make.",
+"There are no windows at all this time, so the sniper team can't support you.",
+"The deal is taking place on the 2nd floor right now, so expect that much tougher resistance.",
+"You have 15 minutes, but the suspects may call for backup. Ideally, finish within 10.",
+"Stay sharp! That is the situation."
+]
+},
+{
+"id": "B22",
+"file": "B22IVENT.TBL",
+"sha": "a9d7d8774a25",
+"speaker": "Commander",
+"en": [
+"The warehouse is packed with shipping containers that turn the interior into a maze.",
+"Visibility is poor, too! Think ahead and watch every move you make.",
+"There are no windows at all this time, so the sniper team can't support you.",
+"The deal is taking place on the 2nd floor right now, so expect that much tougher resistance.",
+"You have 15 minutes, but the suspects may call for backup. Ideally, finish within 8.",
+"Stay sharp! That is the situation."
+]
+},
+{
+"id": "B23",
+"file": "B23IVENT.TBL",
+"sha": "3bef0ceee77a",
+"speaker": "Commander",
+"en": [
+"The warehouse is packed with shipping containers that turn the interior into a maze.",
+"Visibility is poor, too! Think ahead and watch every move you make.",
+"There are no windows at all this time, so the sniper team can't support you.",
+"The deal is taking place on the 2nd floor right now, so expect that much tougher resistance.",
+"You have 15 minutes, but the suspects may call for backup. Ideally, finish within 6.",
+"Stay sharp! That is the situation."
+]
+},
+{
+"id": "B31",
+"file": "B31IVENT.TBL",
+"sha": "4d61f439424d",
+"speaker": "Commander",
+"en": [
+"Our reports point to an illegal arms facility on the 41st floor of this building.",
+"The express elevator only goes up to the 40th. Take the north stairs from there to reach the 41st.",
+"As for support, the snipers' firing positions only let them cover floors up to the 40th.",
+"That is all our intelligence tells us. But as you can see, the layout of the 41st floor is very different from the 40th.",
+"There is probably a hidden room somewhere. The guns we need as evidence are likely there too.",
+"Find them at all costs and seize them as evidence.",
+"You have 20 minutes, but ideally finish within 13. That is the situation."
+]
+},
+{
+"id": "B32",
+"file": "B32IVENT.TBL",
+"sha": "2b199cfecb55",
+"speaker": "Commander",
+"en": [
+"Our reports point to an illegal arms facility on the 41st floor of this building.",
+"The express elevator only goes up to the 40th. Take the north stairs from there to reach the 41st.",
+"As for support, the snipers' firing positions only let them cover floors up to the 40th.",
+"That is all our intelligence tells us. But as you can see, the layout of the 41st floor is very different from the 40th.",
+"There is probably a hidden room somewhere. The guns we need as evidence are likely there too.",
+"Find them at all costs and seize them as evidence.",
+"You have 20 minutes, but ideally finish within 10. That is the situation."
+]
+},
+{
+"id": "B33",
+"file": "B33IVENT.TBL",
+"sha": "c49597d798b4",
+"speaker": "Commander",
+"en": [
+"Our reports point to an illegal arms facility on the 41st floor of this building.",
+"The express elevator only goes up to the 40th. Take the north stairs from there to reach the 41st.",
+"As for support, the snipers' firing positions only let them cover floors up to the 40th.",
+"That is all our intelligence tells us. But as you can see, the layout of the 41st floor is very different from the 40th.",
+"There is probably a hidden room somewhere. The guns we need as evidence are likely there too.",
+"Find them at all costs and seize them as evidence.",
+"You have 20 minutes, but ideally finish within 8. That is the situation."
+]
+},
+{
+"id": "A",
+"file": "A_IVENT.TBL",
+"sha": "31ed38f00379",
+"speaker": "Commander",
+"en": [
+"With you on the team, J-SWAT's future looks bright. Keep up the good work!"
+]
+},
+{
+"id": "B",
+"file": "B_IVENT.TBL",
+"sha": "353dd8a041a4",
+"speaker": "Commander",
+"en": [
+"You were so close to a perfect mission! Keep at it."
+]
+},
+{
+"id": "C",
+"file": "C_IVENT.TBL",
+"sha": "a8c4f5a952d1",
+"speaker": "Commander",
+"en": [
+"Not quite there yet.",
+"Respecting human life, seizing evidence, finishing on time... I think you already know where you fell short. Keep at it."
+]
+},
+{
+"id": "D",
+"file": "D_IVENT.TBL",
+"sha": "a9dbcadfa012",
+"speaker": "Commander",
+"en": [
+"We are police officers! I want you to show more respect for human life."
+]
+},
+{
+"id": "E",
+"file": "E_IVENT.TBL",
+"sha": "d0f550ffc296",
+"speaker": "Commander",
+"en": [
+"There is more to our job than firing a gun! Think carefully about what you need to do before you act!"
+]
+},
+{
+"id": "F",
+"file": "F_IVENT.TBL",
+"sha": "6491bb242164",
+"speaker": "Commander",
+"en": [
+"I have nothing more to say to you!"
+]
+},
+{
+"id": "G",
+"file": "G_IVENT.TBL",
+"sha": "b961683e2bf1",
+"speaker": "Commander",
+"en": [
+"Hide behind walls and objects, check where the enemy is, then pop out and shoot! Once you've fired, duck straight back into cover!",
+"Charging in with guns blazing won't work!"
+]
+},
+{
+"id": "H",
+"file": "H_IVENT.TBL",
+"sha": "89ce6b880943",
+"speaker": "Commander",
+"en": [
+"Are you making good use of the sniper team? They can hit any enemy near a window!",
+"Have them take out enemies in spots that are hard to break through, or those who attack the moment you come up the stairs."
+]
+},
+{
+"id": "I",
+"file": "I_IVENT.TBL",
+"sha": "b95d82d4184c",
+"speaker": "Commander",
+"en": [
+"Set the snipers' firing time to match your own pace!",
+"Remember how long it takes you to reach the spot where you posted them, then give them that time.",
+"If they hit the target right in front of you, all you have to do is make the arrest!"
+]
+},
+{
+"id": "J",
+"file": "J_IVENT.TBL",
+"sha": "37b359048ed3",
+"speaker": "Commander",
+"en": [
+"Sometimes you'll land more shots from a distance than up close.",
+"Take shotguns, for example. The shot spreads out, so it hits more easily from a little way back."
+]
+},
+{
+"id": "K",
+"file": "K_IVENT.TBL",
+"sha": "649905b03845",
+"speaker": "Commander",
+"en": [
+"Check a gun's stopping power and rate of fire before you equip it! A powerful gun isn't always an effective one. Some take a long time between shots.",
+"Another way is to bring a fast-firing gun and plenty of ammo, and keep shooting.",
+"Choosing gear that suits you is one of the keys to a successful mission."
+]
+}
+]

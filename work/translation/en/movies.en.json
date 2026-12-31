@@ -1,0 +1,958 @@
+{
+"JSWAT01": [
+{
+"id": "JSWAT01-001",
+"start": 19.1,
+"end": 23.6,
+"en": "A street gang war has broken out in Tokyo."
+},
+{
+"id": "JSWAT01-002",
+"start": 24.4,
+"end": 27.8,
+"en": "It appears to be a fight over territory."
+},
+{
+"id": "JSWAT01-003",
+"start": 28.5,
+"end": 32.3,
+"en": "But what matters is that they have firearms,"
+},
+{
+"id": "JSWAT01-004",
+"start": 32.4,
+"end": 34.8,
+"en": "and nearly 20 people have been injured."
+},
+{
+"id": "JSWAT01-005",
+"start": 41.2,
+"end": 43.5,
+"en": "It seemed they'd be easy to arrest,"
+},
+{
+"id": "JSWAT01-006",
+"start": 43.7,
+"end": 47.2,
+"en": "but they ignored the police\nand fired indiscriminately."
+},
+{
+"id": "JSWAT01-007",
+"start": 47.5,
+"end": 50.7,
+"en": "The police side has reportedly suffered\nmany casualties as well."
+},
+{
+"id": "JSWAT01-008",
+"start": 68.0,
+"end": 69.2,
+"en": "Fall back! Fall back!"
+},
+{
+"id": "JSWAT01-009",
+"start": 73.0,
+"end": 76.8,
+"en": "Given how violent the suspects are\nand how powerful their guns are,"
+},
+{
+"id": "JSWAT01-010",
+"start": 76.9,
+"end": 79.8,
+"en": "regular police were judged\nunable to deal with them."
+},
+{
+"id": "JSWAT01-011",
+"start": 80.6,
+"end": 82.7,
+"en": "That's where we come in."
+},
+{
+"id": "JSWAT01-012",
+"start": 85.8,
+"end": 89.8,
+"en": "With the consent of the police chief, the governor\nand the Public Safety Commission,"
+},
+{
+"id": "JSWAT01-013",
+"start": 89.8,
+"end": 92.8,
+"en": "J-SWAT has finally been ordered to deploy."
+},
+{
+"id": "JSWAT01-014",
+"start": 96.9,
+"end": 100.5,
+"en": "The suspects have taken hostages and\nbarricaded themselves in the Tsukada Building."
+},
+{
+"id": "JSWAT01-015",
+"start": 102.8,
+"end": 107.4,
+"en": "Getaway money, a getaway helicopter\nand a guarantee of their safety."
+},
+{
+"id": "JSWAT01-016",
+"start": 107.8,
+"end": 109.4,
+"en": "Those are their demands."
+},
+{
+"id": "JSWAT01-017",
+"start": 116.3,
+"end": 119.9,
+"en": "The authorities have told them\ntheir demands will be met."
+},
+{
+"id": "JSWAT01-018",
+"start": 121.0,
+"end": 124.8,
+"en": "Of course, that is only to buy us time\nto move in and take control."
+},
+{
+"id": "JSWAT01-019",
+"start": 125.7,
+"end": 128.0,
+"en": "We need to act quickly and carefully."
+},
+{
+"id": "JSWAT01-020",
+"start": 129.4,
+"end": 132.9,
+"en": "Your orders: rescue the hostages\nand arrest the suspects."
+},
+{
+"id": "JSWAT01-021",
+"start": 134.2,
+"end": 137.0,
+"en": "If the situation demands it,\nyou may shoot to kill."
+},
+{
+"id": "JSWAT01-022",
+"start": 139.0,
+"end": 140.9,
+"en": "There are about ten suspects."
+},
+{
+"id": "JSWAT01-023",
+"start": 141.8,
+"end": 143.8,
+"en": "They aren't used to handling guns,"
+},
+{
+"id": "JSWAT01-024",
+"start": 144.3,
+"end": 148.2,
+"en": "and they don't seem to have posted anyone\nat the building's key points."
+},
+{
+"id": "JSWAT01-025",
+"start": 148.4,
+"end": 149.9,
+"en": "They're amateurs."
+},
+{
+"id": "JSWAT01-026",
+"start": 151.6,
+"end": 154.1,
+"en": "Taking control should be fairly easy,"
+},
+{
+"id": "JSWAT01-027",
+"start": 155.3,
+"end": 159.3,
+"en": "but we don't want them to snap\nand shoot the hostages."
+},
+{
+"id": "JSWAT01-028",
+"start": 160.6,
+"end": 162.7,
+"en": "They are extremely agitated."
+},
+{
+"id": "JSWAT01-029",
+"start": 164.4,
+"end": 168.4,
+"en": "I repeat: act quickly and carefully."
+},
+{
+"id": "JSWAT01-030",
+"start": 169.4,
+"end": 171.2,
+"en": "Good luck."
+}
+],
+"JSWAT03": [
+{
+"id": "JSWAT03-001",
+"start": 10.9,
+"end": 14.6,
+"en": "Lately, guns of every kind have been\nspreading through Japanese society."
+},
+{
+"id": "JSWAT03-002",
+"start": 15.3,
+"end": 18.5,
+"en": "The cause is an illegal arms ring\nat work in the shadows."
+},
+{
+"id": "JSWAT03-003",
+"start": 19.1,
+"end": 24.9,
+"en": "They make their own guns and flood\nthe black market with them at bargain prices."
+},
+{
+"id": "JSWAT03-004",
+"start": 30.1,
+"end": 34.0,
+"en": "It's true that gun crime has been\nrising steadily in recent years."
+},
+{
+"id": "JSWAT03-005",
+"start": 34.3,
+"end": 39.0,
+"en": "But most of the handguns used in crimes\nare the same type,"
+},
+{
+"id": "JSWAT03-006",
+"start": 39.0,
+"end": 41.8,
+"en": "commonly known as the \"Original.\""
+},
+{
+"id": "JSWAT03-007",
+"start": 42.5,
+"end": 46.2,
+"en": "The authorities have finally identified\nthe group that makes and sells them."
+},
+{
+"id": "JSWAT03-008",
+"start": 47.5,
+"end": 50.5,
+"en": "They are known as Handgunner's."
+},
+{
+"id": "JSWAT03-009",
+"start": 55.4,
+"end": 60.7,
+"en": "It's hard to believe that Handgunner's\nis only after the profit from selling guns."
+},
+{
+"id": "JSWAT03-010",
+"start": 61.5,
+"end": 65.6,
+"en": "Why run the risk of making guns themselves,\nonly to spread them around so cheaply?"
+},
+{
+"id": "JSWAT03-011",
+"start": 65.6,
+"end": 69.7,
+"en": "Their true goal may be\nto turn Japan into a gun society."
+},
+{
+"id": "JSWAT03-012",
+"start": 71.3,
+"end": 75.1,
+"en": "Then there's their smuggling route,\nwhich we still can't pin down."
+},
+{
+"id": "JSWAT03-013",
+"start": 75.3,
+"end": 82.0,
+"en": "The way they slip past our investigation hints\nat merchants of death behind the group."
+},
+{
+"id": "JSWAT03-014",
+"start": 82.7,
+"end": 84.5,
+"en": "That is the authorities' view."
+},
+{
+"id": "JSWAT03-015",
+"start": 88.3,
+"end": 91.9,
+"en": "We've just learned of a gun deal\ninvolving Handgunner's."
+},
+{
+"id": "JSWAT03-016",
+"start": 92.3,
+"end": 95.1,
+"en": "Head to Warehouse 3\nat Yamate Wharf at once."
+},
+{
+"id": "JSWAT03-017",
+"start": 95.7,
+"end": 98.8,
+"en": "The buyers are a major crime syndicate\nwe were already investigating."
+},
+{
+"id": "JSWAT03-018",
+"start": 98.9,
+"end": 101.1,
+"en": "Naturally, the suspects are armed too."
+},
+{
+"id": "JSWAT03-019",
+"start": 103.4,
+"end": 107.1,
+"en": "Take control of the scene,\narrest the suspects,"
+},
+{
+"id": "JSWAT03-020",
+"start": 108.2,
+"end": 112.1,
+"en": "and seize the Originals.\nThose are your orders."
+},
+{
+"id": "JSWAT03-021",
+"start": 114.3,
+"end": 117.7,
+"en": "Take the suspects from Handgunner's alive\nif you possibly can."
+},
+{
+"id": "JSWAT03-022",
+"start": 117.7,
+"end": 120.8,
+"en": "But if the situation demands it,\nyou may shoot to kill."
+},
+{
+"id": "JSWAT03-023",
+"start": 121.5,
+"end": 123.0,
+"en": "Good luck."
+}
+],
+"JSWAT05A": [
+{
+"id": "JSWAT05A-001",
+"start": 2.6,
+"end": 6.3,
+"en": "[You have e-mail. Sender: FSDLVKO@C**>X\nThis mail was sent with an invalid ID.]"
+},
+{
+"id": "JSWAT05A-002",
+"start": 6.5,
+"end": 10.2,
+"en": "[WARNING: System may be hacked. Run\nanti-virus or seal off up to Level 5.]"
+},
+{
+"id": "JSWAT05A-003",
+"start": 10.3,
+"end": 11.9,
+"en": "Something terrible has happened."
+},
+{
+"id": "JSWAT05A-004",
+"start": 11.9,
+"end": 13.4,
+"en": "What do you intend to do?"
+},
+{
+"id": "JSWAT05A-005",
+"start": 13.5,
+"end": 15.4,
+"en": "It's a threat, sent by e-mail."
+},
+{
+"id": "JSWAT05A-006",
+"start": 15.4,
+"end": 16.7,
+"en": "A threat to the government?"
+},
+{
+"id": "JSWAT05A-007",
+"start": 16.7,
+"end": 17.7,
+"en": "What does it say?"
+},
+{
+"id": "JSWAT05A-008",
+"start": 17.7,
+"end": 20.0,
+"en": "[Do not interfere with us.]"
+},
+{
+"id": "JSWAT05A-009",
+"start": 20.3,
+"end": 23.7,
+"en": "It's Handgunner's,\nclaiming responsibility."
+},
+{
+"id": "JSWAT05A-010",
+"start": 25.4,
+"end": 26.9,
+"en": "J-SWAT, is it?"
+},
+{
+"id": "JSWAT05A-011",
+"start": 27.5,
+"end": 29.7,
+"en": "What a headache you've created."
+},
+{
+"id": "JSWAT05A-012",
+"start": 30.1,
+"end": 32.5,
+"en": "It was your idea in the first place."
+},
+{
+"id": "JSWAT05A-013",
+"start": 32.5,
+"end": 33.6,
+"en": "Now, now."
+},
+{
+"id": "JSWAT05A-014",
+"start": 34.6,
+"end": 36.4,
+"en": "So, what do you want from me?"
+},
+{
+"id": "JSWAT05A-015",
+"start": 37.2,
+"end": 38.5,
+"en": "Don't worry."
+},
+{
+"id": "JSWAT05A-016",
+"start": 38.5,
+"end": 41.2,
+"en": "No one is asking for your half-baked ideas."
+},
+{
+"id": "JSWAT05A-017",
+"start": 41.2,
+"end": 45.1,
+"en": "We want J-SWAT to suspend\nits activities for a while."
+},
+{
+"id": "JSWAT05A-018",
+"start": 45.1,
+"end": 46.8,
+"en": "Here's what Handgunner's is saying:"
+},
+{
+"id": "JSWAT05A-019",
+"start": 46.8,
+"end": 51.8,
+"en": "if we refuse their demands, they'll launch\nindiscriminate missile attacks on Tokyo."
+},
+{
+"id": "JSWAT05A-020",
+"start": 51.8,
+"end": 53.2,
+"en": "What are you going to do?"
+},
+{
+"id": "JSWAT05A-021",
+"start": 54.1,
+"end": 57.9,
+"en": "Given the size of their organization,\nit isn't necessarily a bluff."
+},
+{
+"id": "JSWAT05A-022",
+"start": 58.9,
+"end": 60.8,
+"en": "Please give us the order to deploy."
+},
+{
+"id": "JSWAT05A-023",
+"start": 61.4,
+"end": 63.7,
+"en": "Wh-What are you thinking?!"
+},
+{
+"id": "JSWAT05A-024",
+"start": 63.7,
+"end": 67.5,
+"en": "What if they fire those missiles?! Well?!"
+},
+{
+"id": "JSWAT05A-025",
+"start": 70.3,
+"end": 71.5,
+"en": "Now, hold on."
+},
+{
+"id": "JSWAT05A-026",
+"start": 72.0,
+"end": 73.8,
+"en": "The authorities aren't fools either."
+},
+{
+"id": "JSWAT05A-027",
+"start": 74.7,
+"end": 77.6,
+"en": "We should know where Handgunner's\nis hiding before long."
+},
+{
+"id": "JSWAT05A-028",
+"start": 78.3,
+"end": 81.2,
+"en": "Forensics is running a computer analysis."
+},
+{
+"id": "JSWAT05A-029",
+"start": 86.3,
+"end": 88.8,
+"en": "The question is what to do with J-SWAT."
+},
+{
+"id": "JSWAT05A-030",
+"start": 88.8,
+"end": 91.2,
+"en": "They're provoking the enemy\nmore than necessary."
+},
+{
+"id": "JSWAT05A-031",
+"start": 91.2,
+"end": 93.4,
+"en": "Suspend operations for now, and..."
+},
+{
+"id": "JSWAT05A-032",
+"start": 94.3,
+"end": 97.6,
+"en": "Director! Please turn on the TV!\nIt's terrible!"
+},
+{
+"id": "JSWAT05A-033",
+"start": 108.2,
+"end": 109.9,
+"en": "Here is the news."
+},
+{
+"id": "JSWAT05A-034",
+"start": 110.3,
+"end": 113.9,
+"en": "At 2:40 this afternoon,\nthe Central Building was blown up."
+},
+{
+"id": "JSWAT05A-035",
+"start": 114.0,
+"end": 118.0,
+"en": "This is unconfirmed, but it is believed\nto have been a missile strike."
+},
+{
+"id": "JSWAT05A-036",
+"start": 118.2,
+"end": 123.6,
+"en": "It is absolutely unbelievable, but a missile\nappears to have destroyed the Central Building."
+},
+{
+"id": "JSWAT05A-037",
+"start": 129.4,
+"end": 131.0,
+"en": "Please stand by."
+},
+{
+"id": "JSWAT05A-038",
+"start": 131.7,
+"end": 133.6,
+"en": "We now continue with the news."
+},
+{
+"id": "JSWAT05A-039",
+"start": 134.3,
+"end": 138.0,
+"en": "The missile's trajectory has just revealed\nwhere it was launched."
+},
+{
+"id": "JSWAT05A-040",
+"start": 138.0,
+"end": 139.9,
+"en": "[Suspected launch sites: 2 in Tokyo]"
+},
+{
+"id": "JSWAT05A-043",
+"start": 140.0,
+"end": 142.3,
+"en": "[Tragedy! Building Blown Up!?]"
+},
+{
+"id": "JSWAT05A-041",
+"start": 142.4,
+"end": 147.7,
+"en": "Police went to the scene, but all they found\nwas a wireless launcher."
+},
+{
+"id": "JSWAT05A-042",
+"start": 148.3,
+"end": 151.2,
+"en": "Who on earth could have done such a thing?"
+},
+{
+"id": "JSWAT05A-044",
+"start": 158.1,
+"end": 159.4,
+"en": "How many times must I say it?"
+},
+{
+"id": "JSWAT05A-045",
+"start": 159.6,
+"end": 162.1,
+"en": "What if they rain missiles down\nall over Tokyo?!"
+},
+{
+"id": "JSWAT05A-046",
+"start": 163.1,
+"end": 165.8,
+"en": "J-SWAT is supposed to be\na secret unit, isn't it?"
+},
+{
+"id": "JSWAT05A-047",
+"start": 165.9,
+"end": 168.4,
+"en": "You don't need to act.\nNot on something this dangerous..."
+},
+{
+"id": "JSWAT05A-048",
+"start": 168.5,
+"end": 170.8,
+"en": "But if we can just get a lead on them..."
+},
+{
+"id": "JSWAT05A-049",
+"start": 170.8,
+"end": 172.4,
+"en": "There you go again..."
+},
+{
+"id": "JSWAT05A-050",
+"start": 172.4,
+"end": 174.4,
+"en": "Isn't that what a secret unit is for?"
+},
+{
+"id": "JSWAT05A-051",
+"start": 174.4,
+"end": 175.3,
+"en": "Look, in any case..."
+},
+{
+"id": "JSWAT05A-052",
+"start": 175.3,
+"end": 176.5,
+"en": "But listen..."
+},
+{
+"id": "JSWAT05A-053",
+"start": 177.0,
+"end": 179.8,
+"en": "Well, let's all think this over once more."
+}
+],
+"JSWAT05B": [
+{
+"id": "JSWAT05B-001",
+"start": 38.5,
+"end": 40.0,
+"en": "You're all here."
+},
+{
+"id": "JSWAT05B-002",
+"start": 51.3,
+"end": 62.6,
+"en": "[The analyzed evidence may have been made\nby Kawakami Heavy Industries.]"
+},
+{
+"id": "JSWAT05B-003",
+"start": 71.8,
+"end": 73.8,
+"en": "The time has finally come."
+},
+{
+"id": "JSWAT05B-004",
+"start": 74.2,
+"end": 78.2,
+"en": "But for J-SWAT, this will be\nan unauthorized operation."
+},
+{
+"id": "JSWAT05B-005",
+"start": 79.1,
+"end": 83.5,
+"en": "If we fail, what awaits us\nis punishment under criminal law."
+},
+{
+"id": "JSWAT05B-006",
+"start": 84.8,
+"end": 87.7,
+"en": "And it will be for far more\nthan just trespassing."
+},
+{
+"id": "JSWAT05B-007",
+"start": 89.3,
+"end": 90.8,
+"en": "Are you still willing?"
+},
+{
+"id": "JSWAT05B-008",
+"start": 95.1,
+"end": 97.2,
+"en": "Good. These are your final orders."
+},
+{
+"id": "JSWAT05B-009",
+"start": 97.9,
+"end": 103.4,
+"en": "We had believed the Original was made by\nHavan, a mid-sized American gun maker."
+},
+{
+"id": "JSWAT05B-010",
+"start": 105.0,
+"end": 110.5,
+"en": "To open up a new market in Japan, they formed\na technical tie-up with Kawakami Heavy Industries."
+},
+{
+"id": "JSWAT05B-011",
+"start": 111.9,
+"end": 115.6,
+"en": "Why could we never find\nHandgunner's smuggling route?"
+},
+{
+"id": "JSWAT05B-012",
+"start": 115.8,
+"end": 117.5,
+"en": "Now we have our answer."
+},
+{
+"id": "JSWAT05B-013",
+"start": 119.0,
+"end": 124.7,
+"en": "The guns were being made right here in Japan,\ninside Kawakami Heavy Industries."
+},
+{
+"id": "JSWAT05B-014",
+"start": 125.7,
+"end": 130.7,
+"en": "These orders must be carried out\nwith the utmost caution, and in secret."
+},
+{
+"id": "JSWAT05B-015",
+"start": 137.1,
+"end": 139.4,
+"en": "Infiltrate Kawakami Heavy Industries."
+},
+{
+"id": "JSWAT05B-016",
+"start": 139.8,
+"end": 142.8,
+"en": "And secure proof that they make the Original."
+},
+{
+"id": "JSWAT05B-017",
+"start": 143.2,
+"end": 146.3,
+"en": "I repeat: this is an unauthorized operation."
+},
+{
+"id": "JSWAT05B-018",
+"start": 146.4,
+"end": 148.4,
+"en": "We are acting apart from the police."
+},
+{
+"id": "JSWAT05B-019",
+"start": 148.9,
+"end": 153.8,
+"en": "If we can't secure the evidence, J-SWAT itself\nwill face punishment under criminal law."
+},
+{
+"id": "JSWAT05B-020",
+"start": 154.3,
+"end": 157.6,
+"en": "Members of Handgunner's will attack you,"
+},
+{
+"id": "JSWAT05B-021",
+"start": 157.8,
+"end": 161.6,
+"en": "but if it takes that to secure the evidence,\nyou may shoot to kill."
+}
+],
+"JSWAT08": [
+{
+"id": "JSWAT08-001",
+"start": 11.0,
+"end": 13.9,
+"en": "Tch! Don't think this is over."
+},
+{
+"id": "JSWAT08-002",
+"start": 14.1,
+"end": 16.8,
+"en": "There are still missiles left in Tokyo."
+},
+{
+"id": "JSWAT08-003",
+"start": 16.9,
+"end": 20.6,
+"en": "And you know, you can always\nput a new head on a puppet."
+},
+{
+"id": "JSWAT08-004",
+"start": 21.0,
+"end": 26.4,
+"en": "Any moment now, another of our leaders\nwill press the wireless launch switch."
+}
+],
+"JSWAT09": [
+{
+"id": "JSWAT09-001",
+"start": 16.1,
+"end": 18.4,
+"en": "Don't think this is over."
+},
+{
+"id": "JSWAT09-002",
+"start": 19.5,
+"end": 22.4,
+"en": "There are still missiles left in Tokyo."
+},
+{
+"id": "JSWAT09-003",
+"start": 23.0,
+"end": 27.4,
+"en": "And you can always put\na new head on a puppet."
+},
+{
+"id": "JSWAT09-004",
+"start": 28.3,
+"end": 32.3,
+"en": "If I die, the other leader"
+},
+{
+"id": "JSWAT09-005",
+"start": 32.6,
+"end": 36.2,
+"en": "will press the wireless launch switch."
+}
+],
+"JSWAT10": [
+{
+"id": "JSWAT10-001",
+"start": 0.6,
+"end": 2.0,
+"en": "Good work."
+},
+{
+"id": "JSWAT10-002",
+"start": 2.5,
+"end": 5.1,
+"en": "We found the Original's production line."
+},
+{
+"id": "JSWAT10-003",
+"start": 5.7,
+"end": 9.3,
+"en": "That proves the crimes of Kawakami\nHeavy Industries and Havan."
+},
+{
+"id": "JSWAT10-004",
+"start": 10.4,
+"end": 14.9,
+"en": "As for those helmets the members\nof Handgunner's were wearing,"
+},
+{
+"id": "JSWAT10-005",
+"start": 15.4,
+"end": 17.4,
+"en": "they were made by Havan after all."
+},
+{
+"id": "JSWAT10-006",
+"start": 18.1,
+"end": 21.5,
+"en": "Fearing investigation, Havan abandoned\nKawakami and leaked the information to us."
+},
+{
+"id": "JSWAT10-006b",
+"start": 21.5,
+"end": 24.2,
+"en": "[Evidence possibly made by\nKawakami Heavy Industries.]"
+},
+{
+"id": "JSWAT10-007",
+"start": 24.6,
+"end": 27.9,
+"en": "It seems Kawakami launched its missile attack\nfor the same reason."
+},
+{
+"id": "JSWAT10-008",
+"start": 28.6,
+"end": 33.6,
+"en": "In any case, those helmets and ours\ngave us the lead we needed."
+},
+{
+"id": "JSWAT10-009",
+"start": 35.8,
+"end": 39.2,
+"en": "Unfortunately, there is something\nI have to tell you."
+},
+{
+"id": "JSWAT10-010",
+"start": 40.6,
+"end": 45.5,
+"en": "We broke service regulations,\nand we must face the consequences."
+},
+{
+"id": "JSWAT10-011",
+"start": 46.8,
+"end": 50.1,
+"en": "As of today, J-SWAT is disbanded."
+},
+{
+"id": "JSWAT10-012",
+"start": 51.5,
+"end": 53.6,
+"en": "I have been dismissed as well."
+},
+{
+"id": "JSWAT10-013",
+"start": 54.6,
+"end": 59.3,
+"en": "However, there's something I want you to see."
+},
+{
+"id": "JSWAT10-014",
+"start": 60.9,
+"end": 64.9,
+"en": "It is my last gift to all of you."
+},
+{
+"id": "JSWAT10-015",
+"start": 68.3,
+"end": 73.5,
+"en": "And so, an unprecedented crime by two firms,\nJapanese and American, appears to be solved."
+},
+{
+"id": "JSWAT10-016",
+"start": 74.0,
+"end": 78.9,
+"en": "J-SWAT played a major part\nin solving the case,"
+},
+{
+"id": "JSWAT10-017",
+"start": 79.0,
+"end": 83.3,
+"en": "but its attack on Kawakami Heavy Industries\nwas carried out without orders."
+},
+{
+"id": "JSWAT10-018",
+"start": 83.5,
+"end": 86.3,
+"en": "Even so, I will say this."
+},
+{
+"id": "JSWAT10-019",
+"start": 86.8,
+"end": 91.7,
+"en": "An attack in defiance of orders\nmay have been illegal, but the ones"
+},
+{
+"id": "JSWAT10-020",
+"start": 91.8,
+"end": 99.2,
+"en": "who saved the people of Tokyo from missiles\nand a gun society were, without a doubt, J-SWAT."
+}
+]
+}

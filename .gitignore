@@ -1,0 +1,22 @@
+# game data, builds, saves
+*.bin
+*.cue
+*.iso
+*.chd
+*.xdelta
+*.dll
+/incoming/
+work/output/
+work/build/
+work/emu/
+work/playtests/
+# generated pictures
+work/ui/preview/
+work/ui/pairs/
+work/ui/ingame/
+work/ui/font_check.json
+# Japanese script text: never commit (AGENTS.md)
+work/source/
+work/translation/*/*.json
+!work/translation/*/*.en.json
+__pycache__/

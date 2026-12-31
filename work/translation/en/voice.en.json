@@ -1,0 +1,4472 @@
+[
+{
+"id": "IROIRO/BAD",
+"sha": "0f166c373679",
+"dur": 15.44,
+"cues": [
+[
+0,
+"What do you think you're doing? What was all that hard training for?"
+],
+[
+4.0,
+"At this rate, no number of lives will be enough."
+],
+[
+7.3,
+"We're not a death squad, and we're not here to play cops."
+],
+[
+12.8,
+"Start over from scratch."
+]
+]
+},
+{
+"id": "IROIRO/GOOD",
+"sha": "4dc530580036",
+"dur": 11.41,
+"cues": [
+[
+0,
+"Well done."
+],
+[
+1.4,
+"Lives first, precise positioning and tactics: a superb fight in every way."
+],
+[
+8.8,
+"I'm proud of you."
+]
+]
+},
+{
+"id": "IROIRO/NEWS01",
+"sha": "7229139ed99e",
+"dur": 46.12,
+"cues": [
+[
+0,
+"In the gang war that broke out late last night,"
+],
+[
+3.9,
+"the suspects who had barricaded themselves with hostages have surrendered."
+],
+[
+8.8,
+"The case was quickly resolved, but there are rumors"
+],
+[
+13.4,
+"that the police used a specially trained unit."
+],
+[
+18.4,
+"The guns the suspects used were not made by any known manufacturer,"
+],
+[
+22.6,
+"nor were they converted guns."
+],
+[
+25.9,
+"This points to a large-scale gun manufacturing or smuggling ring."
+],
+[
+32.1,
+"The suspects' statements revealed that handguns are becoming"
+],
+[
+36.0,
+"widely available on the black market at bargain prices."
+],
+[
+40.1,
+"Police are taking this seriously and plan to begin"
+],
+[
+43.2,
+"an investigation with a special task force."
+]
+]
+},
+{
+"id": "IROIRO/NEWS02",
+"sha": "e94a0e12252b",
+"dur": 47.81,
+"cues": [
+[
+0,
+"We have a report from the investigation division."
+],
+[
+2.0,
+"You took control of the deal and seized the Originals. Both were a success."
+],
+[
+8.2,
+"There was one suspicious thing, though."
+],
+[
+11.1,
+"The helmets the suspects wore closely resembled J-SWAT's own."
+],
+[
+16.2,
+"We asked Kawakami Heavy Industries, and they told us that the helmets"
+],
+[
+20.5,
+"share the same concept as the Armored Soldier Project."
+],
+[
+24.8,
+"Naturally, that brings Havan, who drew up that project,"
+],
+[
+28.3,
+"into the investigation."
+],
+[
+30.2,
+"The authorities suspect Havan of making the Original."
+],
+[
+35.3,
+"Of course, Havan has no factory that makes the Original."
+],
+[
+39.5,
+"So how is Handgunner's circulating it inside Japan?"
+],
+[
+44.2,
+"The investigation will now focus on that one question."
+]
+]
+},
+{
+"id": "IROIRO/NORMAL",
+"sha": "e8d03a71f9ad",
+"dur": 13.32,
+"cues": [
+[
+0,
+"Not a bad result. But you just got lucky this time."
+],
+[
+5.7,
+"Don't expect to keep surviving if you act like this."
+],
+[
+9.5,
+"Think hard about our purpose before you act."
+]
+]
+},
+{
+"id": "IVENT1/1",
+"sha": "53fca576a89d",
+"dur": 1.19,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT1/10",
+"sha": "7756955e76a9",
+"dur": 0.81,
+"cues": [
+[
+0,
+"Easy, easy."
+]
+]
+},
+{
+"id": "IVENT1/100",
+"sha": "9f5e90fff961",
+"dur": 1.39,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT1/101",
+"sha": "6275b94eee5a",
+"dur": 8.18,
+"cues": [
+[
+0,
+"Stay back! Come any closer and I'll kill them!"
+],
+[
+3.1,
+"Help!"
+],
+[
+4.0,
+"Get back!"
+],
+[
+5.0,
+"Don't you care what happens to them?"
+],
+[
+6.9,
+"They'll kill me!"
+]
+]
+},
+{
+"id": "IVENT1/102",
+"sha": "db0f4510d956",
+"dur": 0.81,
+"cues": [],
+"status": "unclear"
+},
+{
+"id": "IVENT1/103",
+"sha": "3e4d563b7d48",
+"dur": 1.06,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT1/104",
+"sha": "d523f130c787",
+"dur": 1.33,
+"cues": [
+[
+0,
+"Better circle around."
+]
+]
+},
+{
+"id": "IVENT1/105",
+"sha": "005b79904cee",
+"dur": 1.05,
+"cues": [
+[
+0,
+"On the left!"
+]
+]
+},
+{
+"id": "IVENT1/106",
+"sha": "a78888f8a13d",
+"dur": 1.05,
+"cues": [
+[
+0,
+"On the right!"
+]
+]
+},
+{
+"id": "IVENT1/107",
+"sha": "a0131e0fb30d",
+"dur": 1.23,
+"cues": [
+[
+0,
+"I'll hit the hostage!"
+]
+]
+},
+{
+"id": "IVENT1/108",
+"sha": "df28b526d3b8",
+"dur": 1.55,
+"cues": [
+[
+0,
+"The hostage is in the way."
+]
+]
+},
+{
+"id": "IVENT1/109",
+"sha": "449674fa6466",
+"dur": 1.23,
+"cues": [
+[
+0,
+"I'm low on ammo."
+]
+]
+},
+{
+"id": "IVENT1/11",
+"sha": "3765d9dd2463",
+"dur": 0.76,
+"cues": [
+[
+0,
+"Let's wipe them out!"
+]
+],
+"status": "by-ear"
+},
+{
+"id": "IVENT1/110",
+"sha": "18d138450d8b",
+"dur": 1.41,
+"cues": [
+[
+0,
+"They're tough."
+]
+]
+},
+{
+"id": "IVENT1/111",
+"sha": "b5f4ac741c1e",
+"dur": 1.11,
+"cues": [
+[
+0,
+"Already?!"
+]
+]
+},
+{
+"id": "IVENT1/112",
+"sha": "bd4e1bddeb93",
+"dur": 1.4,
+"cues": [
+[
+0,
+"You're not getting away!"
+]
+]
+},
+{
+"id": "IVENT1/113",
+"sha": "63ee378be803",
+"dur": 1.02,
+"cues": [
+[
+0,
+"Don't screw with us!"
+]
+]
+},
+{
+"id": "IVENT1/114",
+"sha": "73dfcc073be5",
+"dur": 1.12,
+"cues": [
+[
+0,
+"Did they get away?"
+]
+]
+},
+{
+"id": "IVENT1/115",
+"sha": "8e4bbf7a5968",
+"dur": 1.95,
+"cues": [
+[
+0,
+"Damn! They got away!"
+]
+]
+},
+{
+"id": "IVENT1/116",
+"sha": "40d54815ba49",
+"dur": 1.67,
+"cues": [
+[
+0,
+"This seems to be the place."
+]
+]
+},
+{
+"id": "IVENT1/117",
+"sha": "2e3110828bcd",
+"dur": 1.62,
+"cues": [
+[
+0,
+"Evidence seized."
+]
+]
+},
+{
+"id": "IVENT1/118",
+"sha": "d1d266493435",
+"dur": 2.74,
+"cues": [
+[
+0,
+"The layout is more complex than we were told."
+]
+]
+},
+{
+"id": "IVENT1/119",
+"sha": "22d0f363e7ce",
+"dur": 1.02,
+"cues": [
+[
+0,
+"There's no one here."
+]
+]
+},
+{
+"id": "IVENT1/12",
+"sha": "4f504bfe74c5",
+"dur": 1.09,
+"cues": [
+[
+0,
+"Lives come first!"
+]
+]
+},
+{
+"id": "IVENT1/13",
+"sha": "82dde7ad5836",
+"dur": 1.02,
+"cues": [
+[
+0,
+"Looks like we're surrounded."
+]
+]
+},
+{
+"id": "IVENT1/14",
+"sha": "8eb372995cec",
+"dur": 1.64,
+"cues": [
+[
+0,
+"Whoa! They're good!"
+]
+]
+},
+{
+"id": "IVENT1/15",
+"sha": "b10d4c1d9caf",
+"dur": 1.06,
+"cues": [
+[
+0,
+"The plan was a mistake!"
+]
+]
+},
+{
+"id": "IVENT1/16",
+"sha": "84db9364cdab",
+"dur": 0.65,
+"cues": [
+[
+0,
+"This is bad!"
+]
+]
+},
+{
+"id": "IVENT1/17",
+"sha": "c559a6e0959f",
+"dur": 1.4,
+"cues": [
+[
+0,
+"Hm? Who's there?"
+]
+]
+},
+{
+"id": "IVENT1/18",
+"sha": "ac68881c68b8",
+"dur": 0.9,
+"cues": [
+[
+0,
+"I'll cover you!"
+]
+]
+},
+{
+"id": "IVENT1/19",
+"sha": "0b6e2732d86e",
+"dur": 1.18,
+"cues": [
+[
+0,
+"The diversion's working."
+]
+]
+},
+{
+"id": "IVENT1/2",
+"sha": "dd60ae2f68d9",
+"dur": 0.47,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT1/20",
+"sha": "a72015e70117",
+"dur": 1.11,
+"cues": [
+[
+0,
+"The diversion failed!"
+]
+]
+},
+{
+"id": "IVENT1/21",
+"sha": "1aa4ba122446",
+"dur": 0.98,
+"cues": [
+[
+0,
+"They're lying in wait."
+]
+]
+},
+{
+"id": "IVENT1/22",
+"sha": "4e87bf8f314a",
+"dur": 1.02,
+"cues": [
+[
+0,
+"The sniper hit the target."
+]
+]
+},
+{
+"id": "IVENT1/23",
+"sha": "2c75ab9d8ada",
+"dur": 1.08,
+"cues": [
+[
+0,
+"The sniper missed!"
+]
+]
+},
+{
+"id": "IVENT1/24",
+"sha": "1293de581747",
+"dur": 0.62,
+"cues": [
+[
+0,
+"Go, go!"
+]
+]
+},
+{
+"id": "IVENT1/25",
+"sha": "a364fb568e71",
+"dur": 0.82,
+"cues": [
+[
+0,
+"We've got no choice."
+]
+]
+},
+{
+"id": "IVENT1/26",
+"sha": "5f2e82e9eaf0",
+"dur": 1.03,
+"cues": [
+[
+0,
+"I've got the rear."
+]
+]
+},
+{
+"id": "IVENT1/27",
+"sha": "b53d6d38bad0",
+"dur": 1.41,
+"cues": [
+[
+0,
+"I'm sick of this."
+]
+]
+},
+{
+"id": "IVENT1/28",
+"sha": "5a5225446c1f",
+"dur": 1.13,
+"cues": [
+[
+0,
+"Stay with me!"
+]
+]
+},
+{
+"id": "IVENT1/29",
+"sha": "0498cfda09df",
+"dur": 1.24,
+"cues": [
+[
+0,
+"What a lousy plan."
+]
+]
+},
+{
+"id": "IVENT1/3",
+"sha": "930aa4049d3d",
+"dur": 1.62,
+"cues": [
+[
+0,
+"All right! Operation successful!"
+]
+]
+},
+{
+"id": "IVENT1/30",
+"sha": "9ea06223ad5d",
+"dur": 0.81,
+"cues": [
+[
+0,
+"Going smoothly."
+]
+]
+},
+{
+"id": "IVENT1/31",
+"sha": "e504964d8c4a",
+"dur": 1.15,
+"cues": [
+[
+0,
+"This isn't the way!"
+]
+]
+},
+{
+"id": "IVENT1/32",
+"sha": "7503f75d4859",
+"dur": 1.3,
+"cues": [
+[
+0,
+"You're going the wrong way!"
+]
+]
+},
+{
+"id": "IVENT1/33",
+"sha": "755516d9b558",
+"dur": 1.45,
+"cues": [
+[
+0,
+"What is going on?"
+]
+]
+},
+{
+"id": "IVENT1/34",
+"sha": "8c312aab129e",
+"dur": 1.46,
+"cues": [
+[
+0,
+"That's it! Keep going!"
+]
+]
+},
+{
+"id": "IVENT1/35",
+"sha": "2a3d635e4965",
+"dur": 1.21,
+"cues": [
+[
+0,
+"Hurry! We're out of time!"
+]
+]
+},
+{
+"id": "IVENT1/36",
+"sha": "a9ca308fd0be",
+"dur": 5.46,
+"cues": [
+[
+0,
+"Operation over. I repeat:"
+],
+[
+2.0,
+"operation over. Withdraw immediately."
+]
+]
+},
+{
+"id": "IVENT1/37",
+"sha": "c36b7225e914",
+"dur": 0.88,
+"cues": [
+[
+0,
+"Diversion successful."
+]
+]
+},
+{
+"id": "IVENT1/38",
+"sha": "d5b9ecb5f85c",
+"dur": 0.85,
+"cues": [
+[
+0,
+"Good luck."
+]
+]
+},
+{
+"id": "IVENT1/39",
+"sha": "e4c9f093043c",
+"dur": 0.91,
+"cues": [
+[
+0,
+"Sniper hit confirmed."
+]
+]
+},
+{
+"id": "IVENT1/4",
+"sha": "c18c61b53f8f",
+"dur": 1.98,
+"cues": [
+[
+0,
+"No good! Operation failed!"
+]
+]
+},
+{
+"id": "IVENT1/40",
+"sha": "f7d4467af337",
+"dur": 1.02,
+"cues": [
+[
+0,
+"Hey! Watch out!"
+]
+]
+},
+{
+"id": "IVENT1/41",
+"sha": "8510e73ed3a1",
+"dur": 1.12,
+"cues": [
+[
+0,
+"The enemy is moving upstairs."
+]
+]
+},
+{
+"id": "IVENT1/42",
+"sha": "3776b2419a44",
+"dur": 1.2,
+"cues": [
+[
+0,
+"The enemy is moving downstairs."
+]
+]
+},
+{
+"id": "IVENT1/43",
+"sha": "5e16c60716b1",
+"dur": 1.34,
+"cues": [
+[
+0,
+"The shot missed! Sorry!"
+]
+]
+},
+{
+"id": "IVENT1/44",
+"sha": "e26198d02d12",
+"dur": 2.39,
+"cues": [
+[
+0,
+"Diversion failed. I repeat, diversion failed."
+]
+]
+},
+{
+"id": "IVENT1/45",
+"sha": "91e7adcd1fd1",
+"dur": 0.75,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT1/46",
+"sha": "770610082720",
+"dur": 1.8,
+"cues": [
+[
+0,
+"Multiple enemies approaching ahead of you."
+]
+]
+},
+{
+"id": "IVENT1/47",
+"sha": "b2c8e849d1bf",
+"dur": 0.75,
+"cues": [
+[
+0,
+"Go up!"
+]
+]
+},
+{
+"id": "IVENT1/48",
+"sha": "0b6eb93b1d80",
+"dur": 0.77,
+"cues": [
+[
+0,
+"Go down!"
+]
+]
+},
+{
+"id": "IVENT1/49",
+"sha": "12d0015a0345",
+"dur": 0.84,
+"cues": [
+[
+0,
+"There's a hostage."
+]
+]
+},
+{
+"id": "IVENT1/5",
+"sha": "2e8b37d4045d",
+"dur": 2.07,
+"cues": [
+[
+0,
+"It's... It's over!"
+]
+]
+},
+{
+"id": "IVENT1/50",
+"sha": "e0174428f211",
+"dur": 2.02,
+"cues": [
+[
+0,
+"Pulling out! We're pulling out!"
+]
+]
+},
+{
+"id": "IVENT1/51",
+"sha": "6fe4324ad5fb",
+"dur": 1.52,
+"cues": [
+[
+0,
+"Hurry! There's no time!"
+]
+]
+},
+{
+"id": "IVENT1/52",
+"sha": "fdd7836ae386",
+"dur": 0.99,
+"cues": [
+[
+0,
+"What are you doing?"
+]
+]
+},
+{
+"id": "IVENT1/53",
+"sha": "bcca199ff282",
+"dur": 1.59,
+"cues": [
+[
+0,
+"Special forces ahead! Be careful!"
+]
+]
+},
+{
+"id": "IVENT1/54",
+"sha": "8299de5a133e",
+"dur": 1.55,
+"cues": [
+[
+0,
+"We're badly outgunned."
+]
+]
+},
+{
+"id": "IVENT1/55",
+"sha": "834b970ed187",
+"dur": 1.15,
+"cues": [
+[
+0,
+"That's the target!"
+]
+]
+},
+{
+"id": "IVENT1/56",
+"sha": "c492cc7a7036",
+"dur": 0.98,
+"cues": [
+[
+0,
+"Don't kill the suspects!"
+]
+]
+},
+{
+"id": "IVENT1/57",
+"sha": "16a941c8d03d",
+"dur": 0.67,
+"cues": [
+[
+0,
+"Stay on guard!"
+]
+]
+},
+{
+"id": "IVENT1/58",
+"sha": "b4e08280b29e",
+"dur": 0.7,
+"cues": [
+[
+0,
+"What are you doing?"
+]
+],
+"status": "by-ear"
+},
+{
+"id": "IVENT1/59",
+"sha": "fc7255bcd104",
+"dur": 3.28,
+"cues": [
+[
+0,
+"New information. The ringleader seems to have a hostage."
+]
+]
+},
+{
+"id": "IVENT1/6",
+"sha": "9ba8d4d528bb",
+"dur": 0.39,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT1/60",
+"sha": "2f22ba34f617",
+"dur": 2.62,
+"cues": [
+[
+0,
+"New information. There seem to be special forces."
+]
+]
+},
+{
+"id": "IVENT1/61",
+"sha": "f038bb7c2cf2",
+"dur": 0.61,
+"cues": [
+[
+0,
+"Be careful!"
+]
+]
+},
+{
+"id": "IVENT1/62",
+"sha": "fae2bea8b893",
+"dur": 1.81,
+"cues": [
+[
+0,
+"The leader seems to be in the executive office."
+]
+]
+},
+{
+"id": "IVENT1/63",
+"sha": "b81e59cd2be3",
+"dur": 1.57,
+"cues": [
+[
+0,
+"It's Handgunner's special forces."
+]
+]
+},
+{
+"id": "IVENT1/64",
+"sha": "81cec57c02bb",
+"dur": 3.9,
+"cues": [
+[
+0,
+"We've located the other leader."
+],
+[
+2.0,
+"Special room, top floor of the building."
+]
+]
+},
+{
+"id": "IVENT1/65",
+"sha": "f4bec1df6492",
+"dur": 3.3,
+"cues": [
+[
+0,
+"So the Handgunner's leader was a Kawakami executive."
+]
+]
+},
+{
+"id": "IVENT1/66",
+"sha": "a5b4bae8c580",
+"dur": 1.26,
+"cues": [
+[
+0,
+"Stick to the plan!"
+]
+]
+},
+{
+"id": "IVENT1/67",
+"sha": "bd208e81179a",
+"dur": 0.92,
+"cues": [
+[
+0,
+"Is this all right?"
+]
+]
+},
+{
+"id": "IVENT1/68",
+"sha": "78b83c46f487",
+"dur": 1.19,
+"cues": [
+[
+0,
+"Okay! That settles it!"
+]
+]
+},
+{
+"id": "IVENT1/69",
+"sha": "46ab43a483f6",
+"dur": 0.81,
+"cues": [
+[
+0,
+"Are you giving up?"
+]
+]
+},
+{
+"id": "IVENT1/7",
+"sha": "557f543d20ec",
+"dur": 0.74,
+"cues": [
+[
+0,
+"What?!"
+]
+]
+},
+{
+"id": "IVENT1/70",
+"sha": "9728ce51aaf7",
+"dur": 1.24,
+"cues": [
+[
+0,
+"Yes! That's the spirit!"
+]
+]
+},
+{
+"id": "IVENT1/71",
+"sha": "52b5bfb27815",
+"dur": 2.02,
+"cues": [
+[
+0,
+"Well done! Operation complete!"
+]
+]
+},
+{
+"id": "IVENT1/72",
+"sha": "485174eaafe8",
+"dur": 2.08,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT1/73",
+"sha": "ebf44ed09a1b",
+"dur": 1.05,
+"cues": [
+[
+0,
+"Idiot!"
+]
+]
+},
+{
+"id": "IVENT1/74",
+"sha": "84a22ae38003",
+"dur": 1.27,
+"cues": [
+[
+0,
+"Please stop!"
+]
+]
+},
+{
+"id": "IVENT1/75",
+"sha": "202ef8cabd4a",
+"dur": 2.05,
+"cues": [
+[
+0,
+"Please! Don't shoot!"
+]
+]
+},
+{
+"id": "IVENT1/76",
+"sha": "13bfa6d0d79d",
+"dur": 1.51,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT1/77",
+"sha": "d32ef8657454",
+"dur": 1.28,
+"cues": [
+[
+0,
+"Idiot!"
+]
+]
+},
+{
+"id": "IVENT1/78",
+"sha": "d59b28ad9f00",
+"dur": 1.38,
+"cues": [
+[
+0,
+"No! Stop!"
+]
+]
+},
+{
+"id": "IVENT1/79",
+"sha": "c2f7923b61dc",
+"dur": 1.98,
+"cues": [
+[
+0,
+"Please, don't shoot!"
+]
+]
+},
+{
+"id": "IVENT1/8",
+"sha": "aa1d8d78e313",
+"dur": 0.56,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT1/80",
+"sha": "db497f4eb6c7",
+"dur": 1.47,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT1/81",
+"sha": "835cf4e06a9f",
+"dur": 0.98,
+"cues": [
+[
+0,
+"Don't shoot!"
+]
+]
+},
+{
+"id": "IVENT1/82",
+"sha": "a306976b9656",
+"dur": 1.23,
+"cues": [
+[
+0,
+"Help!"
+]
+]
+},
+{
+"id": "IVENT1/83",
+"sha": "ae627d542c5b",
+"dur": 1.81,
+"cues": [
+[
+0,
+"Wh-Why...?"
+]
+]
+},
+{
+"id": "IVENT1/84",
+"sha": "71eb4278b6e9",
+"dur": 1.38,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT1/85",
+"sha": "6c027a6d10d8",
+"dur": 4.38,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT1/86",
+"sha": "1bb9916b1dbf",
+"dur": 1.91,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT1/87",
+"sha": "415d140d41e5",
+"dur": 1.26,
+"cues": [
+[
+0,
+"Help me!"
+]
+]
+},
+{
+"id": "IVENT1/88",
+"sha": "b2a721b1dad7",
+"dur": 1.16,
+"cues": [
+[
+0,
+"D-Don't shoot!"
+]
+]
+},
+{
+"id": "IVENT1/89",
+"sha": "68f05b69c1b2",
+"dur": 1.01,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT1/9",
+"sha": "8c966758d1b1",
+"dur": 0.67,
+"cues": [
+[
+0,
+"They're tough!"
+]
+]
+},
+{
+"id": "IVENT1/90",
+"sha": "786913a22cc8",
+"dur": 0.61,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT1/91",
+"sha": "feb7ce3e5dba",
+"dur": 2.31,
+"cues": [
+[
+0,
+"Help!"
+]
+]
+},
+{
+"id": "IVENT1/92",
+"sha": "ec943da5c487",
+"dur": 1.56,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT1/93",
+"sha": "34ab3aaa0a3d",
+"dur": 1.76,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT1/94",
+"sha": "5f0bca71e2d6",
+"dur": 0.42,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT1/95",
+"sha": "fdbce22de711",
+"dur": 1.39,
+"cues": [
+[
+0,
+"Come on, help me!"
+]
+]
+},
+{
+"id": "IVENT1/96",
+"sha": "38569f517e68",
+"dur": 0.92,
+"cues": [
+[
+0,
+"Don't shoot!"
+]
+]
+},
+{
+"id": "IVENT1/97",
+"sha": "236b1b0fd252",
+"dur": 1.6,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT1/98",
+"sha": "2eab1b71be0f",
+"dur": 1.75,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT1/99",
+"sha": "13a603dfbfe9",
+"dur": 4.62,
+"cues": [
+[
+0,
+"S-Stop!"
+],
+[
+2.4,
+"Please, don't shoot!"
+]
+]
+},
+{
+"id": "IVENT2/1",
+"sha": "53fca576a89d",
+"dur": 1.19,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/10",
+"sha": "7756955e76a9",
+"dur": 0.81,
+"cues": [
+[
+0,
+"Easy, easy."
+]
+]
+},
+{
+"id": "IVENT2/100",
+"sha": "83e92ca18c25",
+"dur": 0.46,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/101",
+"sha": "cd9d86e2f61a",
+"dur": 0.89,
+"cues": [
+[
+0,
+"Don't shoot!"
+]
+]
+},
+{
+"id": "IVENT2/102",
+"sha": "188504d9a9ca",
+"dur": 1.66,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/103",
+"sha": "74170754603c",
+"dur": 0.51,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/104",
+"sha": "01787ae713a0",
+"dur": 1.27,
+"cues": [
+[
+0,
+"Please, no more."
+]
+]
+},
+{
+"id": "IVENT2/105",
+"sha": "e3761b166b95",
+"dur": 1.07,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/106",
+"sha": "c47023373701",
+"dur": 1.06,
+"cues": [
+[
+0,
+"What the hell?!"
+]
+]
+},
+{
+"id": "IVENT2/107",
+"sha": "8b4159344f29",
+"dur": 1.3,
+"cues": [
+[
+0,
+"H-Help me!"
+]
+]
+},
+{
+"id": "IVENT2/108",
+"sha": "d124e8dc395c",
+"dur": 1.29,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/109",
+"sha": "879b82c5ec89",
+"dur": 0.82,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/11",
+"sha": "3765d9dd2463",
+"dur": 0.76,
+"cues": [
+[
+0,
+"Let's wipe them out!"
+]
+],
+"status": "by-ear"
+},
+{
+"id": "IVENT2/110",
+"sha": "b529d0edea5d",
+"dur": 0.86,
+"cues": [
+[
+0,
+"Don't shoot!"
+]
+]
+},
+{
+"id": "IVENT2/111",
+"sha": "d124e8dc395c",
+"dur": 1.29,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/112",
+"sha": "6aeb11ed5db4",
+"dur": 1.3,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/113",
+"sha": "4b63fca2abef",
+"dur": 1.12,
+"cues": [
+[
+0,
+"Don't shoot!"
+]
+]
+},
+{
+"id": "IVENT2/114",
+"sha": "4042411ccfb7",
+"dur": 1.71,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/115",
+"sha": "27ce04e36243",
+"dur": 1.12,
+"cues": [
+[
+0,
+"Don't get cocky!"
+]
+]
+},
+{
+"id": "IVENT2/116",
+"sha": "7f04263a51e9",
+"dur": 1.58,
+"cues": [
+[
+0,
+"Are you kidding me?"
+]
+]
+},
+{
+"id": "IVENT2/117",
+"sha": "27e4ecb28853",
+"dur": 1.4,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/118",
+"sha": "0280df3c4154",
+"dur": 0.42,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/119",
+"sha": "df22515faf82",
+"dur": 1.46,
+"cues": [
+[
+0,
+"I-I surrender!"
+]
+]
+},
+{
+"id": "IVENT2/12",
+"sha": "4f504bfe74c5",
+"dur": 1.09,
+"cues": [
+[
+0,
+"Lives come first!"
+]
+]
+},
+{
+"id": "IVENT2/120",
+"sha": "52d0feefe705",
+"dur": 0.97,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/121",
+"sha": "7cf3d3456530",
+"dur": 0.92,
+"cues": [
+[
+0,
+"So long!"
+]
+]
+},
+{
+"id": "IVENT2/122",
+"sha": "9cebe8630f4d",
+"dur": 0.89,
+"cues": [
+[
+0,
+"I surrender."
+]
+]
+},
+{
+"id": "IVENT2/123",
+"sha": "52d0feefe705",
+"dur": 0.97,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/124",
+"sha": "add7fbc47bb4",
+"dur": 0.54,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/125",
+"sha": "aaf1b8a83c2d",
+"dur": 0.76,
+"cues": [
+[
+0,
+"I surrender."
+]
+]
+},
+{
+"id": "IVENT2/126",
+"sha": "5dacf9f2eafa",
+"dur": 1.2,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/127",
+"sha": "add7fbc47bb4",
+"dur": 0.54,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/128",
+"sha": "4de73a44f6a3",
+"dur": 1.84,
+"cues": [
+[
+0,
+"N-No more! Don't shoot!"
+]
+]
+},
+{
+"id": "IVENT2/129",
+"sha": "5dacf9f2eafa",
+"dur": 1.2,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/13",
+"sha": "82dde7ad5836",
+"dur": 1.02,
+"cues": [
+[
+0,
+"Looks like we're surrounded."
+]
+]
+},
+{
+"id": "IVENT2/14",
+"sha": "8eb372995cec",
+"dur": 1.64,
+"cues": [
+[
+0,
+"Whoa! They're good!"
+]
+]
+},
+{
+"id": "IVENT2/15",
+"sha": "b10d4c1d9caf",
+"dur": 1.06,
+"cues": [
+[
+0,
+"The plan was a mistake!"
+]
+]
+},
+{
+"id": "IVENT2/16",
+"sha": "84db9364cdab",
+"dur": 0.65,
+"cues": [
+[
+0,
+"This is bad!"
+]
+]
+},
+{
+"id": "IVENT2/17",
+"sha": "c559a6e0959f",
+"dur": 1.4,
+"cues": [
+[
+0,
+"Hm? Who's there?"
+]
+]
+},
+{
+"id": "IVENT2/18",
+"sha": "ac68881c68b8",
+"dur": 0.9,
+"cues": [
+[
+0,
+"I'll cover you!"
+]
+]
+},
+{
+"id": "IVENT2/19",
+"sha": "0b6e2732d86e",
+"dur": 1.18,
+"cues": [
+[
+0,
+"The diversion's working."
+]
+]
+},
+{
+"id": "IVENT2/2",
+"sha": "dd60ae2f68d9",
+"dur": 0.47,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/20",
+"sha": "a72015e70117",
+"dur": 1.11,
+"cues": [
+[
+0,
+"The diversion failed!"
+]
+]
+},
+{
+"id": "IVENT2/2000",
+"sha": "4f5a9cfcf058",
+"dur": 0.18,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/21",
+"sha": "1aa4ba122446",
+"dur": 0.98,
+"cues": [
+[
+0,
+"They're lying in wait."
+]
+]
+},
+{
+"id": "IVENT2/22",
+"sha": "4e87bf8f314a",
+"dur": 1.02,
+"cues": [
+[
+0,
+"The sniper hit the target."
+]
+]
+},
+{
+"id": "IVENT2/23",
+"sha": "2c75ab9d8ada",
+"dur": 1.08,
+"cues": [
+[
+0,
+"The sniper missed!"
+]
+]
+},
+{
+"id": "IVENT2/24",
+"sha": "1293de581747",
+"dur": 0.62,
+"cues": [
+[
+0,
+"Go, go!"
+]
+]
+},
+{
+"id": "IVENT2/25",
+"sha": "a364fb568e71",
+"dur": 0.82,
+"cues": [
+[
+0,
+"We've got no choice."
+]
+]
+},
+{
+"id": "IVENT2/26",
+"sha": "5f2e82e9eaf0",
+"dur": 1.03,
+"cues": [
+[
+0,
+"I've got the rear."
+]
+]
+},
+{
+"id": "IVENT2/27",
+"sha": "b53d6d38bad0",
+"dur": 1.41,
+"cues": [
+[
+0,
+"I'm sick of this."
+]
+]
+},
+{
+"id": "IVENT2/28",
+"sha": "5a5225446c1f",
+"dur": 1.13,
+"cues": [
+[
+0,
+"Stay with me!"
+]
+]
+},
+{
+"id": "IVENT2/29",
+"sha": "0498cfda09df",
+"dur": 1.24,
+"cues": [
+[
+0,
+"What a lousy plan."
+]
+]
+},
+{
+"id": "IVENT2/3",
+"sha": "930aa4049d3d",
+"dur": 1.62,
+"cues": [
+[
+0,
+"All right! Operation successful!"
+]
+]
+},
+{
+"id": "IVENT2/30",
+"sha": "9ea06223ad5d",
+"dur": 0.81,
+"cues": [
+[
+0,
+"Going smoothly."
+]
+]
+},
+{
+"id": "IVENT2/31",
+"sha": "e504964d8c4a",
+"dur": 1.15,
+"cues": [
+[
+0,
+"This isn't the way!"
+]
+]
+},
+{
+"id": "IVENT2/32",
+"sha": "7503f75d4859",
+"dur": 1.3,
+"cues": [
+[
+0,
+"You're going the wrong way!"
+]
+]
+},
+{
+"id": "IVENT2/33",
+"sha": "755516d9b558",
+"dur": 1.45,
+"cues": [
+[
+0,
+"What is going on?"
+]
+]
+},
+{
+"id": "IVENT2/34",
+"sha": "8c312aab129e",
+"dur": 1.46,
+"cues": [
+[
+0,
+"That's it! Keep going!"
+]
+]
+},
+{
+"id": "IVENT2/35",
+"sha": "2a3d635e4965",
+"dur": 1.21,
+"cues": [
+[
+0,
+"Hurry! We're out of time!"
+]
+]
+},
+{
+"id": "IVENT2/36",
+"sha": "a9ca308fd0be",
+"dur": 5.46,
+"cues": [
+[
+0,
+"Operation over. I repeat:"
+],
+[
+2.0,
+"operation over. Withdraw immediately."
+]
+]
+},
+{
+"id": "IVENT2/37",
+"sha": "c36b7225e914",
+"dur": 0.88,
+"cues": [
+[
+0,
+"Diversion successful."
+]
+]
+},
+{
+"id": "IVENT2/38",
+"sha": "d5b9ecb5f85c",
+"dur": 0.85,
+"cues": [
+[
+0,
+"Good luck."
+]
+]
+},
+{
+"id": "IVENT2/39",
+"sha": "e4c9f093043c",
+"dur": 0.91,
+"cues": [
+[
+0,
+"Sniper hit confirmed."
+]
+]
+},
+{
+"id": "IVENT2/4",
+"sha": "c18c61b53f8f",
+"dur": 1.98,
+"cues": [
+[
+0,
+"No good! Operation failed!"
+]
+]
+},
+{
+"id": "IVENT2/40",
+"sha": "f7d4467af337",
+"dur": 1.02,
+"cues": [
+[
+0,
+"Hey! Watch out!"
+]
+]
+},
+{
+"id": "IVENT2/41",
+"sha": "8510e73ed3a1",
+"dur": 1.12,
+"cues": [
+[
+0,
+"The enemy is moving upstairs."
+]
+]
+},
+{
+"id": "IVENT2/42",
+"sha": "3776b2419a44",
+"dur": 1.2,
+"cues": [
+[
+0,
+"The enemy is moving downstairs."
+]
+]
+},
+{
+"id": "IVENT2/43",
+"sha": "5e16c60716b1",
+"dur": 1.34,
+"cues": [
+[
+0,
+"The shot missed! Sorry!"
+]
+]
+},
+{
+"id": "IVENT2/44",
+"sha": "e26198d02d12",
+"dur": 2.39,
+"cues": [
+[
+0,
+"Diversion failed. I repeat, diversion failed."
+]
+]
+},
+{
+"id": "IVENT2/45",
+"sha": "91e7adcd1fd1",
+"dur": 0.75,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/46",
+"sha": "770610082720",
+"dur": 1.8,
+"cues": [
+[
+0,
+"Multiple enemies approaching ahead of you."
+]
+]
+},
+{
+"id": "IVENT2/47",
+"sha": "b2c8e849d1bf",
+"dur": 0.75,
+"cues": [
+[
+0,
+"Go up!"
+]
+]
+},
+{
+"id": "IVENT2/48",
+"sha": "0b6eb93b1d80",
+"dur": 0.77,
+"cues": [
+[
+0,
+"Go down!"
+]
+]
+},
+{
+"id": "IVENT2/49",
+"sha": "12d0015a0345",
+"dur": 0.84,
+"cues": [
+[
+0,
+"There's a hostage."
+]
+]
+},
+{
+"id": "IVENT2/5",
+"sha": "2e8b37d4045d",
+"dur": 2.07,
+"cues": [
+[
+0,
+"It's... It's over!"
+]
+]
+},
+{
+"id": "IVENT2/50",
+"sha": "e0174428f211",
+"dur": 2.02,
+"cues": [
+[
+0,
+"Pulling out! We're pulling out!"
+]
+]
+},
+{
+"id": "IVENT2/51",
+"sha": "6fe4324ad5fb",
+"dur": 1.52,
+"cues": [
+[
+0,
+"Hurry! There's no time!"
+]
+]
+},
+{
+"id": "IVENT2/52",
+"sha": "fdd7836ae386",
+"dur": 0.99,
+"cues": [
+[
+0,
+"What are you doing?"
+]
+]
+},
+{
+"id": "IVENT2/53",
+"sha": "bcca199ff282",
+"dur": 1.59,
+"cues": [
+[
+0,
+"Special forces ahead! Be careful!"
+]
+]
+},
+{
+"id": "IVENT2/54",
+"sha": "8299de5a133e",
+"dur": 1.55,
+"cues": [
+[
+0,
+"We're badly outgunned."
+]
+]
+},
+{
+"id": "IVENT2/55",
+"sha": "834b970ed187",
+"dur": 1.15,
+"cues": [
+[
+0,
+"That's the target!"
+]
+]
+},
+{
+"id": "IVENT2/56",
+"sha": "c492cc7a7036",
+"dur": 0.98,
+"cues": [
+[
+0,
+"Don't kill the suspects!"
+]
+]
+},
+{
+"id": "IVENT2/57",
+"sha": "16a941c8d03d",
+"dur": 0.67,
+"cues": [
+[
+0,
+"Stay on guard!"
+]
+]
+},
+{
+"id": "IVENT2/58",
+"sha": "b4e08280b29e",
+"dur": 0.7,
+"cues": [
+[
+0,
+"What are you doing?"
+]
+],
+"status": "by-ear"
+},
+{
+"id": "IVENT2/59",
+"sha": "fc7255bcd104",
+"dur": 3.28,
+"cues": [
+[
+0,
+"New information. The ringleader seems to have a hostage."
+]
+]
+},
+{
+"id": "IVENT2/6",
+"sha": "9ba8d4d528bb",
+"dur": 0.39,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/60",
+"sha": "2f22ba34f617",
+"dur": 2.62,
+"cues": [
+[
+0,
+"New information. There seem to be special forces."
+]
+]
+},
+{
+"id": "IVENT2/61",
+"sha": "f038bb7c2cf2",
+"dur": 0.61,
+"cues": [
+[
+0,
+"Be careful!"
+]
+]
+},
+{
+"id": "IVENT2/62",
+"sha": "fae2bea8b893",
+"dur": 1.81,
+"cues": [
+[
+0,
+"The leader seems to be in the executive office."
+]
+]
+},
+{
+"id": "IVENT2/63",
+"sha": "b81e59cd2be3",
+"dur": 1.57,
+"cues": [
+[
+0,
+"It's Handgunner's special forces."
+]
+]
+},
+{
+"id": "IVENT2/64",
+"sha": "81cec57c02bb",
+"dur": 3.9,
+"cues": [
+[
+0,
+"We've located the other leader."
+],
+[
+2.0,
+"Special room, top floor of the building."
+]
+]
+},
+{
+"id": "IVENT2/65",
+"sha": "f4bec1df6492",
+"dur": 3.3,
+"cues": [
+[
+0,
+"So the Handgunner's leader was a Kawakami executive."
+]
+]
+},
+{
+"id": "IVENT2/66",
+"sha": "a5b4bae8c580",
+"dur": 1.26,
+"cues": [
+[
+0,
+"Stick to the plan!"
+]
+]
+},
+{
+"id": "IVENT2/67",
+"sha": "bd208e81179a",
+"dur": 0.92,
+"cues": [
+[
+0,
+"Is this all right?"
+]
+]
+},
+{
+"id": "IVENT2/68",
+"sha": "78b83c46f487",
+"dur": 1.19,
+"cues": [
+[
+0,
+"Okay! That settles it!"
+]
+]
+},
+{
+"id": "IVENT2/69",
+"sha": "46ab43a483f6",
+"dur": 0.81,
+"cues": [
+[
+0,
+"Are you giving up?"
+]
+]
+},
+{
+"id": "IVENT2/7",
+"sha": "557f543d20ec",
+"dur": 0.74,
+"cues": [
+[
+0,
+"What?!"
+]
+]
+},
+{
+"id": "IVENT2/70",
+"sha": "9728ce51aaf7",
+"dur": 1.24,
+"cues": [
+[
+0,
+"Yes! That's the spirit!"
+]
+]
+},
+{
+"id": "IVENT2/71",
+"sha": "52b5bfb27815",
+"dur": 2.02,
+"cues": [
+[
+0,
+"Well done! Operation complete!"
+]
+]
+},
+{
+"id": "IVENT2/72",
+"sha": "36bcfb0cd6c4",
+"dur": 1.33,
+"cues": [
+[
+0,
+"Better circle around."
+]
+]
+},
+{
+"id": "IVENT2/73",
+"sha": "87b52bb822d2",
+"dur": 1.05,
+"cues": [
+[
+0,
+"On the left!"
+]
+]
+},
+{
+"id": "IVENT2/74",
+"sha": "37f5332be8bb",
+"dur": 1.05,
+"cues": [
+[
+0,
+"On the right!"
+]
+]
+},
+{
+"id": "IVENT2/75",
+"sha": "63e29fcbdcc1",
+"dur": 1.23,
+"cues": [
+[
+0,
+"I'll hit the hostage!"
+]
+]
+},
+{
+"id": "IVENT2/76",
+"sha": "26098089a036",
+"dur": 1.55,
+"cues": [
+[
+0,
+"The hostage is in the way."
+]
+]
+},
+{
+"id": "IVENT2/77",
+"sha": "41a47cadc1f5",
+"dur": 1.23,
+"cues": [
+[
+0,
+"I'm low on ammo."
+]
+]
+},
+{
+"id": "IVENT2/78",
+"sha": "88480f25cbec",
+"dur": 1.41,
+"cues": [
+[
+0,
+"They're tough."
+]
+]
+},
+{
+"id": "IVENT2/79",
+"sha": "04628d80cead",
+"dur": 1.11,
+"cues": [
+[
+0,
+"Already?!"
+]
+]
+},
+{
+"id": "IVENT2/8",
+"sha": "aa1d8d78e313",
+"dur": 0.56,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT2/80",
+"sha": "6fc61c23616d",
+"dur": 1.4,
+"cues": [
+[
+0,
+"You're not getting away!"
+]
+]
+},
+{
+"id": "IVENT2/81",
+"sha": "d89d69b23356",
+"dur": 1.02,
+"cues": [
+[
+0,
+"Don't screw with us!"
+]
+]
+},
+{
+"id": "IVENT2/82",
+"sha": "a634c6d26b6e",
+"dur": 1.12,
+"cues": [
+[
+0,
+"Did they get away?"
+]
+]
+},
+{
+"id": "IVENT2/83",
+"sha": "02650c1de803",
+"dur": 1.95,
+"cues": [
+[
+0,
+"Damn! They got away!"
+]
+]
+},
+{
+"id": "IVENT2/84",
+"sha": "4adc7c798b22",
+"dur": 1.73,
+"cues": [
+[
+0,
+"Something's off about that wall."
+]
+]
+},
+{
+"id": "IVENT2/85",
+"sha": "b364584af758",
+"dur": 1.51,
+"cues": [
+[
+0,
+"It's a hologram."
+]
+]
+},
+{
+"id": "IVENT2/86",
+"sha": "da4f2fae58e4",
+"dur": 1.67,
+"cues": [
+[
+0,
+"This seems to be the place."
+]
+]
+},
+{
+"id": "IVENT2/87",
+"sha": "172952bb8e6a",
+"dur": 1.62,
+"cues": [
+[
+0,
+"Evidence seized."
+]
+]
+},
+{
+"id": "IVENT2/88",
+"sha": "1db40fa2ad29",
+"dur": 2.8,
+"cues": [
+[
+0,
+"Just as I thought. It's full of guns and special gear."
+]
+]
+},
+{
+"id": "IVENT2/89",
+"sha": "11aacea1fb91",
+"dur": 1.37,
+"cues": [
+[
+0,
+"We have all the evidence."
+]
+]
+},
+{
+"id": "IVENT2/9",
+"sha": "8c966758d1b1",
+"dur": 0.67,
+"cues": [
+[
+0,
+"They're tough!"
+]
+]
+},
+{
+"id": "IVENT2/90",
+"sha": "cc01f9165a18",
+"dur": 1.65,
+"cues": [
+[
+0,
+"So that's the mastermind?"
+]
+]
+},
+{
+"id": "IVENT2/91",
+"sha": "7acf30062a86",
+"dur": 2.44,
+"cues": [
+[
+0,
+"So this room has a hidden door too."
+]
+]
+},
+{
+"id": "IVENT2/92",
+"sha": "441f467699c9",
+"dur": 2.74,
+"cues": [
+[
+0,
+"The layout is more complex than we were told."
+]
+]
+},
+{
+"id": "IVENT2/93",
+"sha": "eb9ef0c04a12",
+"dur": 1.02,
+"cues": [
+[
+0,
+"There's no one here."
+]
+]
+},
+{
+"id": "IVENT2/94",
+"sha": "cd1b4beab569",
+"dur": 1.59,
+"cues": [
+[
+0,
+"Looks like they're still inside."
+]
+]
+},
+{
+"id": "IVENT2/95",
+"sha": "f024d87444b8",
+"dur": 1.43,
+"cues": [
+[
+0,
+"The switch is off."
+]
+]
+},
+{
+"id": "IVENT2/96",
+"sha": "c650ca310028",
+"dur": 3.31,
+"cues": [
+[
+0,
+"It's over. Stop this useless resistance and give up."
+]
+]
+},
+{
+"id": "IVENT2/97",
+"sha": "e58deb617f21",
+"dur": 11.22,
+"cues": [
+[
+0,
+"Message from backup:"
+],
+[
+1.4,
+"the main suspects fled down hidden stairs, into the 1st-floor warehouse."
+],
+[
+5.1,
+"Six of them in all."
+],
+[
+6.4,
+"Backup has every exit covered."
+],
+[
+8.6,
+"Arresting the main suspects is up to you."
+]
+]
+},
+{
+"id": "IVENT2/98",
+"sha": "47ae628a5057",
+"dur": 1.82,
+"cues": [
+[
+0,
+"They're trying to get away by elevator!"
+]
+]
+},
+{
+"id": "IVENT2/99",
+"sha": "13a603dfbfe9",
+"dur": 4.62,
+"cues": [
+[
+0,
+"S-Stop!"
+],
+[
+2.4,
+"Please, don't shoot!"
+]
+]
+},
+{
+"id": "IVENT3/1",
+"sha": "53fca576a89d",
+"dur": 1.19,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/10",
+"sha": "7756955e76a9",
+"dur": 0.81,
+"cues": [
+[
+0,
+"Easy, easy."
+]
+]
+},
+{
+"id": "IVENT3/100",
+"sha": "83e92ca18c25",
+"dur": 0.46,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/101",
+"sha": "cd9d86e2f61a",
+"dur": 0.89,
+"cues": [
+[
+0,
+"Don't shoot!"
+]
+]
+},
+{
+"id": "IVENT3/102",
+"sha": "188504d9a9ca",
+"dur": 1.66,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/103",
+"sha": "6283e0a8dff4",
+"dur": 0.33,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/106",
+"sha": "c47023373701",
+"dur": 1.06,
+"cues": [
+[
+0,
+"What the hell?!"
+]
+]
+},
+{
+"id": "IVENT3/107",
+"sha": "8b4159344f29",
+"dur": 1.3,
+"cues": [
+[
+0,
+"H-Help me!"
+]
+]
+},
+{
+"id": "IVENT3/109",
+"sha": "879b82c5ec89",
+"dur": 0.82,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/11",
+"sha": "3765d9dd2463",
+"dur": 0.76,
+"cues": [
+[
+0,
+"Let's wipe them out!"
+]
+],
+"status": "by-ear"
+},
+{
+"id": "IVENT3/110",
+"sha": "b529d0edea5d",
+"dur": 0.86,
+"cues": [
+[
+0,
+"Don't shoot!"
+]
+]
+},
+{
+"id": "IVENT3/111",
+"sha": "d124e8dc395c",
+"dur": 1.29,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/112",
+"sha": "6aeb11ed5db4",
+"dur": 1.3,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/113",
+"sha": "4b63fca2abef",
+"dur": 1.12,
+"cues": [
+[
+0,
+"Don't shoot!"
+]
+]
+},
+{
+"id": "IVENT3/114",
+"sha": "4042411ccfb7",
+"dur": 1.71,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/115",
+"sha": "27ce04e36243",
+"dur": 1.12,
+"cues": [
+[
+0,
+"Don't get cocky!"
+]
+]
+},
+{
+"id": "IVENT3/116",
+"sha": "7f04263a51e9",
+"dur": 1.58,
+"cues": [
+[
+0,
+"Are you kidding me?"
+]
+]
+},
+{
+"id": "IVENT3/117",
+"sha": "27e4ecb28853",
+"dur": 1.4,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/118",
+"sha": "0280df3c4154",
+"dur": 0.42,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/119",
+"sha": "df22515faf82",
+"dur": 1.46,
+"cues": [
+[
+0,
+"I-I surrender!"
+]
+]
+},
+{
+"id": "IVENT3/12",
+"sha": "4f504bfe74c5",
+"dur": 1.09,
+"cues": [
+[
+0,
+"Lives come first!"
+]
+]
+},
+{
+"id": "IVENT3/120",
+"sha": "52d0feefe705",
+"dur": 0.97,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/121",
+"sha": "add7fbc47bb4",
+"dur": 0.54,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/122",
+"sha": "aaf1b8a83c2d",
+"dur": 0.76,
+"cues": [
+[
+0,
+"I surrender."
+]
+]
+},
+{
+"id": "IVENT3/123",
+"sha": "5dacf9f2eafa",
+"dur": 1.2,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/124",
+"sha": "c114b1846516",
+"dur": 1.12,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/125",
+"sha": "693dfff59834",
+"dur": 1.41,
+"cues": [
+[
+0,
+"All right, all right."
+]
+]
+},
+{
+"id": "IVENT3/126",
+"sha": "867674c27404",
+"dur": 4.23,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/127",
+"sha": "c5ae6a6f714a",
+"dur": 1.46,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/128",
+"sha": "1b85da44b73c",
+"dur": 4.29,
+"cues": [
+[
+0,
+"So you finally made it this far."
+],
+[
+2.5,
+"Damn you people."
+]
+]
+},
+{
+"id": "IVENT3/129",
+"sha": "ba917dfc59d2",
+"dur": 12.91,
+"cues": [
+[
+0,
+"Ha ha ha! It's a miracle you got this far."
+],
+[
+6.0,
+"You were lucky."
+],
+[
+8.5,
+"But your luck ends here."
+]
+]
+},
+{
+"id": "IVENT3/13",
+"sha": "82dde7ad5836",
+"dur": 1.02,
+"cues": [
+[
+0,
+"Looks like we're surrounded."
+]
+]
+},
+{
+"id": "IVENT3/130",
+"sha": "243ab69ec2a5",
+"dur": 1.84,
+"cues": [
+[
+0,
+"Ha ha ha ha!"
+]
+]
+},
+{
+"id": "IVENT3/131",
+"sha": "f80051642deb",
+"dur": 4.53,
+"cues": [
+[
+0,
+"W-W-Wait!"
+],
+[
+1.2,
+"All right, all right! You win."
+]
+]
+},
+{
+"id": "IVENT3/132",
+"sha": "3be694cd95a2",
+"dur": 2.46,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/133",
+"sha": "b14401244176",
+"dur": 0.49,
+"cues": [
+[
+0,
+"Don't shoot!"
+]
+]
+},
+{
+"id": "IVENT3/134",
+"sha": "23696b0fece8",
+"dur": 2.47,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/135",
+"sha": "31d8dab4ec1a",
+"dur": 14.14,
+"cues": [
+[
+3.0,
+"You people are reckless to come this far."
+],
+[
+6.8,
+"Give people like you a little power, and you soon grow conceited"
+],
+[
+10.6,
+"and set foot on forbidden ground."
+]
+]
+},
+{
+"id": "IVENT3/136",
+"sha": "699878a03bca",
+"dur": 9.94,
+"cues": [
+[
+0,
+"Those weapons of yours... We are the ones who gave them to you."
+],
+[
+5.5,
+"You could say we are the parents who gave you life."
+]
+]
+},
+{
+"id": "IVENT3/137",
+"sha": "216463da0930",
+"dur": 12.07,
+"cues": [
+[
+0,
+"Well, what now? Will you kill me too?"
+],
+[
+4.0,
+"You came here drunk on power. You're as guilty as I am."
+],
+[
+8.6,
+"There's no need to add to your crimes."
+]
+]
+},
+{
+"id": "IVENT3/138",
+"sha": "44a1e1f652d8",
+"dur": 11.7,
+"cues": [
+[
+0,
+"Unlike you, I don't throw lives away."
+],
+[
+4.0,
+"If you are police officers,"
+],
+[
+7.0,
+"you wouldn't shoot someone with their hands up, would you?"
+]
+]
+},
+{
+"id": "IVENT3/139",
+"sha": "873b5c4a73e9",
+"dur": 3.25,
+"cues": [
+[
+0,
+"Fools! This is what you get for ruining my plan!"
+]
+]
+},
+{
+"id": "IVENT3/14",
+"sha": "8eb372995cec",
+"dur": 1.64,
+"cues": [
+[
+0,
+"Whoa! They're good!"
+]
+]
+},
+{
+"id": "IVENT3/140",
+"sha": "7a6140771344",
+"dur": 2.23,
+"cues": [
+[
+0,
+"Th-That can't be!"
+]
+]
+},
+{
+"id": "IVENT3/141",
+"sha": "abff2e4d9a01",
+"dur": 14.05,
+"cues": [
+[
+3.0,
+"Even if you defeat me,"
+],
+[
+4.6,
+"this country will soon be wreathed in gunsmoke."
+]
+]
+},
+{
+"id": "IVENT3/142",
+"sha": "1f1fd31b7fb6",
+"dur": 6.18,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/143",
+"sha": "fedf33b3f66d",
+"dur": 4.1,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/144",
+"sha": "484dbd2b4412",
+"dur": 2.18,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/145",
+"sha": "0ccfd1e40815",
+"dur": 15.19,
+"cues": [
+[
+2.4,
+"Something's not right."
+],
+[
+7.0,
+"Looks like they're still inside."
+],
+[
+9.7,
+"I'm low on ammo."
+],
+[
+11.2,
+"We've got no choice."
+]
+]
+},
+{
+"id": "IVENT3/15",
+"sha": "b10d4c1d9caf",
+"dur": 1.06,
+"cues": [
+[
+0,
+"The plan was a mistake!"
+]
+]
+},
+{
+"id": "IVENT3/16",
+"sha": "84db9364cdab",
+"dur": 0.65,
+"cues": [
+[
+0,
+"This is bad!"
+]
+]
+},
+{
+"id": "IVENT3/17",
+"sha": "c559a6e0959f",
+"dur": 1.4,
+"cues": [
+[
+0,
+"Hm? Who's there?"
+]
+]
+},
+{
+"id": "IVENT3/18",
+"sha": "ac68881c68b8",
+"dur": 0.9,
+"cues": [
+[
+0,
+"I'll cover you!"
+]
+]
+},
+{
+"id": "IVENT3/19",
+"sha": "0b6e2732d86e",
+"dur": 1.18,
+"cues": [
+[
+0,
+"The diversion's working."
+]
+]
+},
+{
+"id": "IVENT3/2",
+"sha": "dd60ae2f68d9",
+"dur": 0.47,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/20",
+"sha": "a72015e70117",
+"dur": 1.11,
+"cues": [
+[
+0,
+"The diversion failed!"
+]
+]
+},
+{
+"id": "IVENT3/21",
+"sha": "1aa4ba122446",
+"dur": 0.98,
+"cues": [
+[
+0,
+"They're lying in wait."
+]
+]
+},
+{
+"id": "IVENT3/22",
+"sha": "4e87bf8f314a",
+"dur": 1.02,
+"cues": [
+[
+0,
+"The sniper hit the target."
+]
+]
+},
+{
+"id": "IVENT3/23",
+"sha": "2c75ab9d8ada",
+"dur": 1.08,
+"cues": [
+[
+0,
+"The sniper missed!"
+]
+]
+},
+{
+"id": "IVENT3/24",
+"sha": "1293de581747",
+"dur": 0.62,
+"cues": [
+[
+0,
+"Go, go!"
+]
+]
+},
+{
+"id": "IVENT3/25",
+"sha": "a364fb568e71",
+"dur": 0.82,
+"cues": [
+[
+0,
+"We've got no choice."
+]
+]
+},
+{
+"id": "IVENT3/26",
+"sha": "5f2e82e9eaf0",
+"dur": 1.03,
+"cues": [
+[
+0,
+"I've got the rear."
+]
+]
+},
+{
+"id": "IVENT3/27",
+"sha": "b53d6d38bad0",
+"dur": 1.41,
+"cues": [
+[
+0,
+"I'm sick of this."
+]
+]
+},
+{
+"id": "IVENT3/28",
+"sha": "5a5225446c1f",
+"dur": 1.13,
+"cues": [
+[
+0,
+"Stay with me!"
+]
+]
+},
+{
+"id": "IVENT3/29",
+"sha": "0498cfda09df",
+"dur": 1.24,
+"cues": [
+[
+0,
+"What a lousy plan."
+]
+]
+},
+{
+"id": "IVENT3/3",
+"sha": "930aa4049d3d",
+"dur": 1.62,
+"cues": [
+[
+0,
+"All right! Operation successful!"
+]
+]
+},
+{
+"id": "IVENT3/30",
+"sha": "9ea06223ad5d",
+"dur": 0.81,
+"cues": [
+[
+0,
+"Going smoothly."
+]
+]
+},
+{
+"id": "IVENT3/31",
+"sha": "e504964d8c4a",
+"dur": 1.15,
+"cues": [
+[
+0,
+"This isn't the way!"
+]
+]
+},
+{
+"id": "IVENT3/32",
+"sha": "7503f75d4859",
+"dur": 1.3,
+"cues": [
+[
+0,
+"You're going the wrong way!"
+]
+]
+},
+{
+"id": "IVENT3/33",
+"sha": "755516d9b558",
+"dur": 1.45,
+"cues": [
+[
+0,
+"What is going on?"
+]
+]
+},
+{
+"id": "IVENT3/34",
+"sha": "8c312aab129e",
+"dur": 1.46,
+"cues": [
+[
+0,
+"That's it! Keep going!"
+]
+]
+},
+{
+"id": "IVENT3/35",
+"sha": "2a3d635e4965",
+"dur": 1.21,
+"cues": [
+[
+0,
+"Hurry! We're out of time!"
+]
+]
+},
+{
+"id": "IVENT3/36",
+"sha": "a9ca308fd0be",
+"dur": 5.46,
+"cues": [
+[
+0,
+"Operation over. I repeat:"
+],
+[
+2.0,
+"operation over. Withdraw immediately."
+]
+]
+},
+{
+"id": "IVENT3/37",
+"sha": "c36b7225e914",
+"dur": 0.88,
+"cues": [
+[
+0,
+"Diversion successful."
+]
+]
+},
+{
+"id": "IVENT3/38",
+"sha": "d5b9ecb5f85c",
+"dur": 0.85,
+"cues": [
+[
+0,
+"Good luck."
+]
+]
+},
+{
+"id": "IVENT3/39",
+"sha": "e4c9f093043c",
+"dur": 0.91,
+"cues": [
+[
+0,
+"Sniper hit confirmed."
+]
+]
+},
+{
+"id": "IVENT3/4",
+"sha": "c18c61b53f8f",
+"dur": 1.98,
+"cues": [
+[
+0,
+"No good! Operation failed!"
+]
+]
+},
+{
+"id": "IVENT3/40",
+"sha": "f7d4467af337",
+"dur": 1.02,
+"cues": [
+[
+0,
+"Hey! Watch out!"
+]
+]
+},
+{
+"id": "IVENT3/41",
+"sha": "8510e73ed3a1",
+"dur": 1.12,
+"cues": [
+[
+0,
+"The enemy is moving upstairs."
+]
+]
+},
+{
+"id": "IVENT3/42",
+"sha": "3776b2419a44",
+"dur": 1.2,
+"cues": [
+[
+0,
+"The enemy is moving downstairs."
+]
+]
+},
+{
+"id": "IVENT3/43",
+"sha": "5e16c60716b1",
+"dur": 1.34,
+"cues": [
+[
+0,
+"The shot missed! Sorry!"
+]
+]
+},
+{
+"id": "IVENT3/44",
+"sha": "e26198d02d12",
+"dur": 2.39,
+"cues": [
+[
+0,
+"Diversion failed. I repeat, diversion failed."
+]
+]
+},
+{
+"id": "IVENT3/45",
+"sha": "91e7adcd1fd1",
+"dur": 0.75,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/46",
+"sha": "770610082720",
+"dur": 1.8,
+"cues": [
+[
+0,
+"Multiple enemies approaching ahead of you."
+]
+]
+},
+{
+"id": "IVENT3/47",
+"sha": "b2c8e849d1bf",
+"dur": 0.75,
+"cues": [
+[
+0,
+"Go up!"
+]
+]
+},
+{
+"id": "IVENT3/48",
+"sha": "0b6eb93b1d80",
+"dur": 0.77,
+"cues": [
+[
+0,
+"Go down!"
+]
+]
+},
+{
+"id": "IVENT3/49",
+"sha": "12d0015a0345",
+"dur": 0.84,
+"cues": [
+[
+0,
+"There's a hostage."
+]
+]
+},
+{
+"id": "IVENT3/5",
+"sha": "2e8b37d4045d",
+"dur": 2.07,
+"cues": [
+[
+0,
+"It's... It's over!"
+]
+]
+},
+{
+"id": "IVENT3/50",
+"sha": "e0174428f211",
+"dur": 2.02,
+"cues": [
+[
+0,
+"Pulling out! We're pulling out!"
+]
+]
+},
+{
+"id": "IVENT3/51",
+"sha": "6fe4324ad5fb",
+"dur": 1.52,
+"cues": [
+[
+0,
+"Hurry! There's no time!"
+]
+]
+},
+{
+"id": "IVENT3/52",
+"sha": "fdd7836ae386",
+"dur": 0.99,
+"cues": [
+[
+0,
+"What are you doing?"
+]
+]
+},
+{
+"id": "IVENT3/53",
+"sha": "bcca199ff282",
+"dur": 1.59,
+"cues": [
+[
+0,
+"Special forces ahead! Be careful!"
+]
+]
+},
+{
+"id": "IVENT3/54",
+"sha": "8299de5a133e",
+"dur": 1.55,
+"cues": [
+[
+0,
+"We're badly outgunned."
+]
+]
+},
+{
+"id": "IVENT3/55",
+"sha": "834b970ed187",
+"dur": 1.15,
+"cues": [
+[
+0,
+"That's the target!"
+]
+]
+},
+{
+"id": "IVENT3/56",
+"sha": "c492cc7a7036",
+"dur": 0.98,
+"cues": [
+[
+0,
+"Don't kill the suspects!"
+]
+]
+},
+{
+"id": "IVENT3/57",
+"sha": "16a941c8d03d",
+"dur": 0.67,
+"cues": [
+[
+0,
+"Stay on guard!"
+]
+]
+},
+{
+"id": "IVENT3/58",
+"sha": "b4e08280b29e",
+"dur": 0.7,
+"cues": [
+[
+0,
+"What are you doing?"
+]
+],
+"status": "by-ear"
+},
+{
+"id": "IVENT3/59",
+"sha": "fc7255bcd104",
+"dur": 3.28,
+"cues": [
+[
+0,
+"New information. The ringleader seems to have a hostage."
+]
+]
+},
+{
+"id": "IVENT3/6",
+"sha": "9ba8d4d528bb",
+"dur": 0.39,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/60",
+"sha": "2f22ba34f617",
+"dur": 2.62,
+"cues": [
+[
+0,
+"New information. There seem to be special forces."
+]
+]
+},
+{
+"id": "IVENT3/61",
+"sha": "f038bb7c2cf2",
+"dur": 0.61,
+"cues": [
+[
+0,
+"Be careful!"
+]
+]
+},
+{
+"id": "IVENT3/62",
+"sha": "fae2bea8b893",
+"dur": 1.81,
+"cues": [
+[
+0,
+"The leader seems to be in the executive office."
+]
+]
+},
+{
+"id": "IVENT3/63",
+"sha": "b81e59cd2be3",
+"dur": 1.57,
+"cues": [
+[
+0,
+"It's Handgunner's special forces."
+]
+]
+},
+{
+"id": "IVENT3/64",
+"sha": "81cec57c02bb",
+"dur": 3.9,
+"cues": [
+[
+0,
+"We've located the other leader."
+],
+[
+2.0,
+"Special room, top floor of the building."
+]
+]
+},
+{
+"id": "IVENT3/65",
+"sha": "f4bec1df6492",
+"dur": 3.3,
+"cues": [
+[
+0,
+"So the Handgunner's leader was a Kawakami executive."
+]
+]
+},
+{
+"id": "IVENT3/66",
+"sha": "a5b4bae8c580",
+"dur": 1.26,
+"cues": [
+[
+0,
+"Stick to the plan!"
+]
+]
+},
+{
+"id": "IVENT3/67",
+"sha": "bd208e81179a",
+"dur": 0.92,
+"cues": [
+[
+0,
+"Is this all right?"
+]
+]
+},
+{
+"id": "IVENT3/68",
+"sha": "78b83c46f487",
+"dur": 1.19,
+"cues": [
+[
+0,
+"Okay! That settles it!"
+]
+]
+},
+{
+"id": "IVENT3/69",
+"sha": "46ab43a483f6",
+"dur": 0.81,
+"cues": [
+[
+0,
+"Are you giving up?"
+]
+]
+},
+{
+"id": "IVENT3/7",
+"sha": "557f543d20ec",
+"dur": 0.74,
+"cues": [
+[
+0,
+"What?!"
+]
+]
+},
+{
+"id": "IVENT3/70",
+"sha": "9728ce51aaf7",
+"dur": 1.24,
+"cues": [
+[
+0,
+"Yes! That's the spirit!"
+]
+]
+},
+{
+"id": "IVENT3/71",
+"sha": "52b5bfb27815",
+"dur": 2.02,
+"cues": [
+[
+0,
+"Well done! Operation complete!"
+]
+]
+},
+{
+"id": "IVENT3/72",
+"sha": "d523f130c787",
+"dur": 1.33,
+"cues": [
+[
+0,
+"Better circle around."
+]
+]
+},
+{
+"id": "IVENT3/73",
+"sha": "005b79904cee",
+"dur": 1.05,
+"cues": [
+[
+0,
+"On the left!"
+]
+]
+},
+{
+"id": "IVENT3/74",
+"sha": "a78888f8a13d",
+"dur": 1.05,
+"cues": [
+[
+0,
+"On the right!"
+]
+]
+},
+{
+"id": "IVENT3/75",
+"sha": "a0131e0fb30d",
+"dur": 1.23,
+"cues": [
+[
+0,
+"I'll hit the hostage!"
+]
+]
+},
+{
+"id": "IVENT3/76",
+"sha": "df28b526d3b8",
+"dur": 1.55,
+"cues": [
+[
+0,
+"The hostage is in the way."
+]
+]
+},
+{
+"id": "IVENT3/77",
+"sha": "449674fa6466",
+"dur": 1.23,
+"cues": [
+[
+0,
+"I'm low on ammo."
+]
+]
+},
+{
+"id": "IVENT3/78",
+"sha": "18d138450d8b",
+"dur": 1.41,
+"cues": [
+[
+0,
+"They're tough."
+]
+]
+},
+{
+"id": "IVENT3/79",
+"sha": "b5f4ac741c1e",
+"dur": 1.11,
+"cues": [
+[
+0,
+"Already?!"
+]
+]
+},
+{
+"id": "IVENT3/8",
+"sha": "aa1d8d78e313",
+"dur": 0.56,
+"cues": [],
+"status": "no-speech"
+},
+{
+"id": "IVENT3/80",
+"sha": "bd4e1bddeb93",
+"dur": 1.4,
+"cues": [
+[
+0,
+"You're not getting away!"
+]
+]
+},
+{
+"id": "IVENT3/81",
+"sha": "63ee378be803",
+"dur": 1.02,
+"cues": [
+[
+0,
+"Don't screw with us!"
+]
+]
+},
+{
+"id": "IVENT3/82",
+"sha": "73dfcc073be5",
+"dur": 1.12,
+"cues": [
+[
+0,
+"Did they get away?"
+]
+]
+},
+{
+"id": "IVENT3/83",
+"sha": "8e4bbf7a5968",
+"dur": 1.95,
+"cues": [
+[
+0,
+"Damn! They got away!"
+]
+]
+},
+{
+"id": "IVENT3/84",
+"sha": "181f23a8f1c4",
+"dur": 1.73,
+"cues": [
+[
+0,
+"Something's off about that wall."
+]
+]
+},
+{
+"id": "IVENT3/85",
+"sha": "abbc8e834735",
+"dur": 1.51,
+"cues": [
+[
+0,
+"It's a hologram."
+]
+]
+},
+{
+"id": "IVENT3/86",
+"sha": "40d54815ba49",
+"dur": 1.67,
+"cues": [
+[
+0,
+"This seems to be the place."
+]
+]
+},
+{
+"id": "IVENT3/87",
+"sha": "2e3110828bcd",
+"dur": 1.62,
+"cues": [
+[
+0,
+"Evidence seized."
+]
+]
+},
+{
+"id": "IVENT3/88",
+"sha": "b1f6d6d40837",
+"dur": 2.8,
+"cues": [
+[
+0,
+"Just as I thought. It's full of guns and special gear."
+]
+]
+},
+{
+"id": "IVENT3/89",
+"sha": "7f4526f8a1c1",
+"dur": 1.37,
+"cues": [
+[
+0,
+"We have all the evidence."
+]
+]
+},
+{
+"id": "IVENT3/9",
+"sha": "8c966758d1b1",
+"dur": 0.67,
+"cues": [
+[
+0,
+"They're tough!"
+]
+]
+},
+{
+"id": "IVENT3/90",
+"sha": "1c05350c9490",
+"dur": 1.65,
+"cues": [
+[
+0,
+"So that's the mastermind?"
+]
+]
+},
+{
+"id": "IVENT3/91",
+"sha": "7acf30062a86",
+"dur": 2.44,
+"cues": [
+[
+0,
+"So this room has a hidden door too."
+]
+]
+},
+{
+"id": "IVENT3/92",
+"sha": "d1d266493435",
+"dur": 2.74,
+"cues": [
+[
+0,
+"The layout is more complex than we were told."
+]
+]
+},
+{
+"id": "IVENT3/93",
+"sha": "22d0f363e7ce",
+"dur": 1.02,
+"cues": [
+[
+0,
+"There's no one here."
+]
+]
+},
+{
+"id": "IVENT3/94",
+"sha": "9c60f7274e57",
+"dur": 1.59,
+"cues": [
+[
+0,
+"Looks like they're still inside."
+]
+]
+},
+{
+"id": "IVENT3/95",
+"sha": "9c65fd9fb048",
+"dur": 1.43,
+"cues": [
+[
+0,
+"The switch is off."
+]
+]
+},
+{
+"id": "IVENT3/96",
+"sha": "18e22b244d91",
+"dur": 3.31,
+"cues": [
+[
+0,
+"It's over. Stop this useless resistance and give up."
+]
+]
+},
+{
+"id": "IVENT3/97",
+"sha": "30bf6091f562",
+"dur": 11.22,
+"cues": [
+[
+0,
+"Message from backup:"
+],
+[
+1.4,
+"the main suspects fled down hidden stairs, into the 1st-floor warehouse."
+],
+[
+5.1,
+"Six of them in all."
+],
+[
+6.4,
+"Backup has every exit covered."
+],
+[
+8.6,
+"Arresting the main suspects is up to you."
+]
+]
+},
+{
+"id": "IVENT3/98",
+"sha": "0a2bba732787",
+"dur": 1.82,
+"cues": [
+[
+0,
+"They're trying to get away by elevator!"
+]
+]
+},
+{
+"id": "IVENT3/99",
+"sha": "2547353a6de5",
+"dur": 15.07,
+"cues": [
+[
+1.9,
+"This seems to be the place."
+],
+[
+5.2,
+"So there's a hidden door."
+],
+[
+7.9,
+"Something's off about that wall."
+],
+[
+10.8,
+"It's a hologram."
+]
+]
+},
+{
+"id": "OTO/OPEN",
+"sha": "190c8e802808",
+"dur": 50.0,
+"cues": [
+[
+1.4,
+"Japan, an economic superpower."
+],
+[
+4.2,
+"In exchange for its enormous economic might,"
+],
+[
+7.0,
+"it came to bear enormous problems."
+],
+[
+11.2,
+"Crime rings squirming in the shadow of prosperity."
+],
+[
+14.6,
+"Worsening public order."
+],
+[
+16.4,
+"An unprecedented wave of brutal crimes using heavy firearms."
+],
+[
+21.4,
+"And a police force no longer able to cope with them."
+],
+[
+26.3,
+"So the Metropolitan Police secretly formed a special unit."
+],
+[
+30.9,
+"Part of neither the police nor the Self-Defense Forces,"
+],
+[
+33.6,
+"it exists only to bring situations under total control."
+],
+[
+37.5,
+"Its actions are kept top secret from the public,"
+],
+[
+40.4,
+"and its very existence is never revealed."
+],
+[
+43.0,
+"The name of that unit is... J-SWAT."
+]
+]
+},
+{
+"id": "OTO/SK_1",
+"sha": "4dc530580036",
+"dur": 11.41,
+"cues": [
+[
+0,
+"Well done."
+],
+[
+1.4,
+"Lives first, precise positioning and tactics: a superb fight in every way."
+],
+[
+8.8,
+"I'm proud of you."
+]
+]
+},
+{
+"id": "OTO/SK_2",
+"sha": "e8d03a71f9ad",
+"dur": 13.32,
+"cues": [
+[
+0,
+"Not a bad result. But you just got lucky this time."
+],
+[
+5.7,
+"Don't expect to keep surviving if you act like this."
+],
+[
+9.5,
+"Think hard about our purpose before you act."
+]
+]
+},
+{
+"id": "OTO/SK_3",
+"sha": "0f166c373679",
+"dur": 15.44,
+"cues": [
+[
+0,
+"What do you think you're doing? What was all that hard training for?"
+],
+[
+4.0,
+"At this rate, no number of lives will be enough."
+],
+[
+7.3,
+"We're not a death squad, and we're not here to play cops."
+],
+[
+12.8,
+"Start over from scratch."
+]
+]
+}
+]

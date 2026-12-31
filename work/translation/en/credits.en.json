@@ -1,0 +1,434 @@
+[
+{
+"head": "Production Staff"
+},
+{
+"role": "Produced by",
+"names": [
+"Takanobu Terada",
+"Yukihiko Takishima"
+]
+},
+{
+"role": "Game Design",
+"names": [
+"Kazuo Tsukada"
+]
+},
+{
+"role": "Direction",
+"names": [
+"Tomonao Sakiyama"
+]
+},
+{
+"role": "Programming",
+"names": [
+"Hidehiro Shibahara"
+]
+},
+{
+"role": "Graphics",
+"names": [
+"Shunsuke Kato",
+"Reiko Yoshizawa",
+"Chiaki Nakanishi",
+"Tomoko Aonuma",
+"Yoshihisa Fujita",
+"Kensaku Jogo",
+"Asuka Sugisaki",
+"Yasuo Yamaguchi"
+]
+},
+{
+"role": "Video Digitizing",
+"names": [
+"Michiyo Hama",
+"Kazuo Tsukada"
+]
+},
+{
+"role": "Music",
+"names": [
+"Noboru Okawara"
+]
+},
+{
+"role": "Gun Design",
+"names": [
+"Masaaki Yamada",
+"Hajime Ishikawa",
+"Kazuo Tsukada"
+]
+},
+{
+"role": "Special Thanks",
+"names": [
+"Takatoshi Sakaida",
+"Satoru Shibahara"
+]
+},
+{
+"head": "Cast"
+},
+{
+"role": "J-SWAT Captain",
+"names": [
+"Kazumasa Takemoto"
+]
+},
+{
+"role": "J-SWAT",
+"names": [
+"Yuji Kitahara",
+"Shinkichi MAX Kinoshita",
+"Shuichi Sumi",
+"Yasushi Higuchi",
+"Yoshitaka Funamoto",
+"Takumi Yuda",
+"Hiroshi Takei"
+]
+},
+{
+"head": "Episode 1"
+},
+{
+"role": "Gang",
+"names": [
+"Shigeo Taniguchi",
+"Hirofumi Nakano",
+"Fumihiko Morita",
+"Hidefumi Kataoka",
+"Norikazu Kataoka",
+"Isao Naruse",
+"Tatsuya Ichikawa"
+]
+},
+{
+"role": "Street Kids",
+"names": [
+"Masaru Ikata",
+"Minami Taguchi",
+"Yohei Isoda",
+"Kaori Goto"
+]
+},
+{
+"head": "Episode 2"
+},
+{
+"role": "Syndicate Boss",
+"names": [
+"Takeshi Ikeda"
+]
+},
+{
+"role": "Syndicate",
+"names": [
+"Masanari Nasu",
+"Satoshi Nakagawa",
+"Tomoyuki Okudaira",
+"Yuya Hamada"
+]
+},
+{
+"head": "Episode 3"
+},
+{
+"role": "Kawakami Employees",
+"names": [
+"Masahiro Ogawa",
+"Tomoyuki Okudaira",
+"Yoshito Kuribayashi",
+"Yoji Taniuchi"
+]
+},
+{
+"role": "Mercenaries",
+"names": [
+"Kazuhiko Shimizu",
+"Koji Nakamura"
+]
+},
+{
+"role": "Bureaucrats",
+"names": [
+"Masatoshi Yamamoto",
+"Ko Sato",
+"Yoshiharu Nakama"
+]
+},
+{
+"role": "Mid Boss",
+"names": [
+"Kazuo Mizuhashi"
+]
+},
+{
+"role": "Final Boss",
+"names": [
+"Taizo Yamamaro"
+]
+},
+{
+"role": "Newscaster",
+"names": [
+"Hitomi Kano"
+]
+},
+{
+"head": "Voices"
+},
+{
+"role": "J-SWAT Captain",
+"names": [
+"Haruhiko Jo"
+]
+},
+{
+"role": "Bureaucrat, Final Boss",
+"names": [
+"Yuichi Meguro"
+]
+},
+{
+"role": "Bureaucrat, Mid Boss",
+"names": [
+"Fumito Ota"
+]
+},
+{
+"role": "Bureaucrats, J-SWAT",
+"names": [
+"Tadashi Wakabayashi",
+"Masaya Kato",
+"Nobuo Takeuchi",
+"Atsushi Miyagi"
+]
+},
+{
+"role": "Others",
+"names": [
+"Takanori Umehara",
+"Yuki Kajita",
+"Takuo Kawamura",
+"Norio Kikuchi",
+"Hisano Satomi"
+]
+},
+{
+"head": "Film Staff"
+},
+{
+"role": "Producer",
+"names": [
+"Masaaki Takashima"
+]
+},
+{
+"role": "Director",
+"names": [
+"Kim Taegwan"
+]
+},
+{
+"role": "Camera",
+"names": [
+"Takanaga Chiba",
+"Satoshi Maeda"
+]
+},
+{
+"role": "Lighting",
+"names": [
+"Shoichi Hirabayashi"
+]
+},
+{
+"role": "Video Engineer",
+"names": [
+"Ryohei Chiwaki"
+]
+},
+{
+"role": "Art Director",
+"names": [
+"Akihiko Iguchi"
+]
+},
+{
+"role": "Action Director",
+"names": [
+"Wataru Tagaya"
+]
+},
+{
+"role": "Gun Effects",
+"names": [
+"Yukitomo Tochino"
+]
+},
+{
+"role": "Assistant Director",
+"names": [
+"Haruhiko Soeda"
+]
+},
+{
+"role": "Production Assistant",
+"names": [
+"Hiromitsu Noguchi"
+]
+},
+{
+"role": "Lighting Assistants",
+"names": [
+"Yoshihiko Kuramoto",
+"Tomomi Fujita",
+"Hiroshi Matsuura"
+]
+},
+{
+"role": "Art Assistants",
+"names": [
+"Hajime Shimakage",
+"Susumu Iimura",
+"Kunio Onda",
+"Norikazu Kataoka"
+]
+},
+{
+"role": "Editing",
+"names": [
+"Yuji Kihara"
+]
+},
+{
+"role": "Audio Mixing",
+"names": [
+"Hitoshi Masuda"
+]
+},
+{
+"role": "Sound Effects",
+"names": [
+"Kenji Shibasaki"
+]
+},
+{
+"role": "Gun Props",
+"names": [
+"Chikara Kano",
+"Shigeru Hamano",
+"Naoko Uda"
+]
+},
+{
+"role": "Hair and Makeup",
+"names": [
+"Miho Takahashi"
+]
+},
+{
+"role": "Stylist",
+"names": [
+"Wakako Ozawa"
+]
+},
+{
+"role": "Production Manager",
+"names": [
+"Nobuo Takeuchi"
+]
+},
+{
+"head": "Costumes"
+},
+{
+"center": "Tokyo Phantom"
+},
+{
+"center": "UEMA CLUB"
+},
+{
+"center": "M'sQ?'s"
+},
+{
+"gap": 10
+},
+{
+"head": "Locations"
+},
+{
+"center": "Studio Q1"
+},
+{
+"center": "Techno Wave 100"
+},
+{
+"gap": 10
+},
+{
+"head": "Production Cooperation"
+},
+{
+"center": "Kurata Promotion Co., Ltd."
+},
+{
+"center": "Acty Kikaku Co., Ltd."
+},
+{
+"center": "Takeuchi Geino Kikaku"
+},
+{
+"center": "Tokushu Bijutsu GAM Ltd."
+},
+{
+"center": "Videorec Co., Ltd."
+},
+{
+"center": "Nihon VTR Co., Ltd."
+},
+{
+"center": "Star Co., Ltd."
+},
+{
+"center": "Sound Box"
+},
+{
+"center": "From Up Ltd."
+},
+{
+"center": "Nakagawa Prosper Ltd."
+},
+{
+"center": "Mizuno Production Co., Ltd."
+},
+{
+"gap": 24
+},
+{
+"head": "Film Production"
+},
+{
+"center": "Alta Jump Co., Ltd."
+},
+{
+"gap": 24
+},
+{
+"head": "Game Production"
+},
+{
+"center": "Nihon Media Programming Co., Ltd."
+},
+{
+"gap": 60
+},
+{
+"head": "Planning and Sales"
+},
+{
+"center": "Banpresto Co., Ltd."
+}
+]

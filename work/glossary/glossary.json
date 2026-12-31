@@ -1,0 +1,210 @@
+[
+ {
+  "jp": "Jスワット",
+  "aliases": [
+   "J-SWAT",
+   "ＪＳＷＡＴ"
+  ],
+  "en": "J-SWAT",
+  "type": "unit",
+  "note": "Written so in the opening narration and on the discs' own art."
+ },
+ {
+  "jp": "特捜機動隊",
+  "aliases": [
+   "特捜機動隊ジェイスワット"
+  ],
+  "en": "Special Mobile Unit",
+  "type": "unit",
+  "note": "Only on the title logo. The disc name keeps Tokusou Kidoutai J-SWAT."
+ },
+ {
+  "jp": "ハンドガンナーズ",
+  "en": "Handgunner's",
+  "type": "group",
+  "note": "Arms ring. Always with the apostrophe; never plural or possessive without rewording."
+ },
+ {
+  "jp": "オリジナル",
+  "en": "Original",
+  "type": "item",
+  "note": "The mystery handgun. \"the Original\" as a type, \"Originals\" for several guns."
+ },
+ {
+  "jp": "川上重工",
+  "aliases": [
+   "加輪上重工"
+  ],
+  "en": "Kawakami Heavy Industries",
+  "short": "Kawakami",
+  "type": "company",
+  "note": "The spoken name; kanji taken from the on-screen report in movie 05B."
+ },
+ {
+  "jp": "ハバン社",
+  "en": "Havan",
+  "type": "company",
+  "note": "American gun maker. Heard only, spelling is ours."
+ },
+ {
+  "jp": "アーマードソルジャー計画",
+  "en": "Armored Soldier Project",
+  "type": "term"
+ },
+ {
+  "jp": "塚田ビル",
+  "en": "Tsukada Building",
+  "type": "place",
+  "note": "Mission 1."
+ },
+ {
+  "jp": "山手埠頭 第三倉庫",
+  "en": "Warehouse 3 at Yamate Wharf",
+  "type": "place",
+  "note": "Mission 2. Heard only."
+ },
+ {
+  "jp": "セントラルビル",
+  "en": "Central Building",
+  "type": "place"
+ },
+ {
+  "jp": "人質",
+  "en": "hostage",
+  "type": "term",
+  "note": "Gender never assumed: they/them."
+ },
+ {
+  "jp": "犯人",
+  "en": "suspect",
+  "type": "term"
+ },
+ {
+  "jp": "主犯",
+  "en": "leader / ringleader / main suspects",
+  "type": "term"
+ },
+ {
+  "jp": "幹部",
+  "en": "leader",
+  "type": "term",
+  "note": "Of Handgunner's. \"executive\" only for a company officer (Kawakami)."
+ },
+ {
+  "jp": "狙撃部隊",
+  "aliases": [
+   "スナイパー部隊"
+  ],
+  "en": "sniper team",
+  "type": "term"
+ },
+ {
+  "jp": "部隊表",
+  "en": "SQUADS",
+  "type": "ui"
+ },
+ {
+  "jp": "作戦・指定",
+  "en": "TACTICS",
+  "type": "ui"
+ },
+ {
+  "jp": "現状報告",
+  "en": "SITUATION",
+  "type": "ui"
+ },
+ {
+  "jp": "装備・装着",
+  "en": "EQUIPMENT",
+  "type": "ui"
+ },
+ {
+  "jp": "装備品選択",
+  "en": "SELECT GEAR",
+  "type": "ui"
+ },
+ {
+  "jp": "ノーチラス",
+  "en": "Nautilus",
+  "type": "gun"
+ },
+ {
+  "jp": "ガーゴイル",
+  "en": "Gargoyle",
+  "type": "gun"
+ },
+ {
+  "jp": "アーケロン",
+  "en": "Archelon",
+  "type": "gun"
+ },
+ {
+  "jp": "バーストシズ",
+  "en": "Burst Siz",
+  "type": "gun",
+  "note": "Spelling of the original HUD."
+ },
+ {
+  "jp": "ビーグル",
+  "en": "Beagle",
+  "type": "gun",
+  "note": "The original HUD spells it VEHIGLE; the kana is Beagle."
+ },
+ {
+  "jp": "パワーガロック",
+  "en": "Power Gallock",
+  "type": "gun",
+  "note": "Spelling of the original HUD."
+ },
+ {
+  "jp": "マッドイーグル",
+  "en": "Mad Eagle",
+  "type": "gun"
+ },
+ {
+  "jp": "セブンゲッター",
+  "en": "Seven Getter",
+  "type": "gun"
+ },
+ {
+  "jp": "マグナショット",
+  "en": "Magna Shot",
+  "type": "gun"
+ },
+ {
+  "jp": "レッドアイ",
+  "en": "Red Eye",
+  "type": "gun"
+ },
+ {
+  "jp": "ニードルノーズ",
+  "en": "Needle Nose",
+  "type": "gun"
+ },
+ {
+  "jp": "ライアット",
+  "en": "Riot",
+  "type": "gun"
+ },
+ {
+  "jp": "トマホーク",
+  "en": "Tomahawk",
+  "type": "gun"
+ },
+ {
+  "jp": "ビッグリボルバー",
+  "en": "Big Revolver",
+  "type": "gun"
+ },
+ {
+  "jp": "ガンポインター",
+  "en": "Gun Pointer",
+  "type": "gun"
+ },
+ {
+  "jp": "ガーデンスナイプ",
+  "en": "Garden Snipe",
+  "type": "gun",
+  "note": "The original HUD spells it GARDEN SNYPE."
+ }
+]
